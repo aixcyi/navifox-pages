@@ -13,7 +13,7 @@ export type SpiritInfo = {
     /** 头像URL。 */
     avatar: string;
 
-    /** 详情页内联地址。 */
+    /** 详情页内联地址，亦用于命中 SpiritProfile 组件中的对应头像。 */
     link: string;
 
     /**
