@@ -183,7 +183,7 @@ pnpm remove vue-router  # 移除依赖
 
 ### 检查依赖版本一致性
 
-对于人类与妖灵而言，可以在根目录执行 `pnpm run syncpack:list`
+对于人类与妖精而言，可以在根目录执行 `pnpm run syncpack:list`
 来查看所有依赖与分布情况以及问题所在；而如果是 AI、Agent
 或类似工具，则只需要执行 `pnpm run syncpack:lint` 并判断
 exit code 即可，非零的值表示需要执行修复。

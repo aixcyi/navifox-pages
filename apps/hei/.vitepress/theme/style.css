@@ -64,6 +64,16 @@
     color: var(--vp-c-text-0);
 }
 
+.VPDoc table ol,
+.VPDoc table ul {
+    margin: 0;
+    padding-left: 1rem;
+}
+
+.VPDoc table li + li {
+    margin-top: 0;
+}
+
 /**
  * Component: Home
  * -------------------------------------------------------------------------- */

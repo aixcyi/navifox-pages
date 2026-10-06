@@ -38,7 +38,7 @@ export const spiritsOC: SpiritInfo[] = [
     {
         name: '绛棂',
         tags: ['临川会馆下派榕城外事部组长', '二级执行者'],
-        avatar: '/assets/spirit/jiangling.jpg',
+        avatar: 'https://i.imgs.ovh/2026/10/06/1d650681257cbafa00925434a1ed236e.jpg',
         link: '/spirit/jiangling',
     },
     {
