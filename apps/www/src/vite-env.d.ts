@@ -2,8 +2,6 @@
 
 // https://cn.vitejs.dev/guide/env-and-mode.html
 
-declare const __APP_VERSION__: string;
-
 interface ImportMetaEnv {}
 
 interface ImportMeta {
