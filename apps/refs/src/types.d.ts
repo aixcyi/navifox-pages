@@ -8,5 +8,3 @@ declare module 'vue-router' {
         logo?: Component;
     }
 }
-
-export {};

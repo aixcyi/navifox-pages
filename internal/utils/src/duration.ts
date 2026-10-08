@@ -123,8 +123,7 @@ export class Duration {
         ]
             .map((v) => BigInt(v[0]!) * product(Duration.SCALES.slice(DurationLevel.MILLISECOND, v[1])))
             .reduce((prev, curr) => prev + curr, 0n);
-        const decimal =
-            `${this.microsecond.toString().padStart(3, '0')}` + `${this.nanosecond.toString().padStart(3, '0')}`;
+        const decimal = `${this.microsecond.toString().padStart(3, '0')}${this.nanosecond.toString().padStart(3, '0')}`;
 
         return Number(`${number}.${decimal}`);
     }

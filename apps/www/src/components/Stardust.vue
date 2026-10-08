@@ -8,6 +8,7 @@ const SPECKS_COUNT = 14;
 const SPECKS_RADII = [1, 1, 1, 1.5] as const;
 
 const surfer = useTemplateRef<HTMLDivElement>('surfer');
+const position = () => `${(Math.random() * 100).toFixed(2)}% ${(Math.random() * 100).toFixed(2)}%`;
 
 /**
  * 一次性随机生成星点，写入 `--dust-specks` 供 `.Dusty` 作为平铺背景使用。
@@ -16,7 +17,6 @@ const surfer = useTemplateRef<HTMLDivElement>('surfer');
  * 滚动／切换视图后稳定占用 13%～23%（瞬时冲到 80%），去掉动画即回落到 0%。
  */
 function sprinkle(): string {
-    const position = () => `${(Math.random() * 100).toFixed(2)}% ${(Math.random() * 100).toFixed(2)}%`;
     const speck = (radius: number) =>
         `radial-gradient(${radius}px ${radius}px at ${position()}, var(--specks) 50%, transparent 51%)`;
     const layers: string[] = [];

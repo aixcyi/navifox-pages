@@ -58,7 +58,7 @@ async function migrate(to) {
             const constellations = genshindb.constellations(name); // 命之座
             if (!info) {
                 console.warn(
-                    `[WARN] Character "${name}" was not in genshin-db! ` + `Check your node.js package version please.`,
+                    `[WARN] Character "${name}" was not in genshin-db! Check your node.js package version please.`,
                 );
             }
             return {

@@ -1,20 +1,28 @@
 <script lang="ts" setup>
 import { gsap } from 'gsap';
-import { onMounted, type TemplateRef, useTemplateRef } from 'vue';
+import { onBeforeUnmount, onMounted, type TemplateRef, useTemplateRef } from 'vue';
 
 defineProps<{ use?: string; flairStyle?: string }>();
 
 const button = useTemplateRef('button');
 const flair = useTemplateRef('flair');
 
+let buttonFactory: ButtonFactory | null = null;
+
 onMounted(() => {
-    new ButtonFactory(button, flair);
+    buttonFactory = new ButtonFactory(button, flair);
+});
+
+onBeforeUnmount(() => {
+    buttonFactory?.destroy();
+    buttonFactory = null;
 });
 
 class ButtonFactory {
     readonly xSet: Function;
     readonly ySet: Function;
     readonly hasFill: boolean;
+    readonly #listeners = new AbortController();
 
     constructor(
         readonly blockRef: TemplateRef<any>,
@@ -23,7 +31,7 @@ class ButtonFactory {
         this.xSet = gsap.quickSetter(this.flair, 'xPercent');
         this.ySet = gsap.quickSetter(this.flair, 'yPercent');
         this.hasFill = this.block.classList.contains('button--fill');
-        this.initEvents();
+        this.init();
     }
 
     get block() {
@@ -45,8 +53,17 @@ class ButtonFactory {
         };
     }
 
-    initEvents() {
-        this.block.addEventListener('mouseenter', (e: MouseEvent) => {
+    destroy() {
+        this.#listeners.abort();
+        gsap.killTweensOf(this.flair);
+    }
+
+    init() {
+        const { signal } = this.#listeners;
+        const listenWithSignal = (type: keyof HTMLElementEventMap, handler: (e: MouseEvent) => void) =>
+            this.block.addEventListener(type, handler, { signal });
+
+        listenWithSignal('mouseenter', (e: MouseEvent) => {
             const { x, y } = this.getXY(e);
 
             this.xSet(x);
@@ -66,8 +83,7 @@ class ButtonFactory {
                 });
             }
         });
-
-        this.block.addEventListener('mouseleave', (e: MouseEvent) => {
+        listenWithSignal('mouseleave', (e: MouseEvent) => {
             const { x, y } = this.getXY(e);
 
             gsap.killTweensOf(this.flair);
@@ -90,8 +106,7 @@ class ButtonFactory {
                 });
             }
         });
-
-        this.block.addEventListener('mousemove', (e: MouseEvent) => {
+        listenWithSignal('mousemove', (e: MouseEvent) => {
             const { x, y } = this.getXY(e);
 
             gsap.to(this.flair, {

@@ -1,7 +1,7 @@
 import { trim } from 'es-toolkit';
 import MarkdownIt from 'markdown-it';
 
-const md = MarkdownIt({ breaks: true })
+const mdit = MarkdownIt({ breaks: true })
     .use((md) => {
         md.inline.ruler.before('emphasis', 'underline', (state, silent) => {
             const MARKUP = '__';
@@ -96,7 +96,7 @@ export function markit(
     // 参数 text 预期的两端是空格“或”换行，而换行后的空格默认为正文，不会移除。
     let result = trim(trim(text), '\n').replaceAll('\\n', '\n');
 
-    result = options?.multiline ? md.render(result) : md.renderInline(result);
+    result = options?.multiline ? mdit.render(result) : mdit.renderInline(result);
 
     return result;
 }

@@ -1,6 +1,5 @@
 import MarkdownIt from 'markdown-it';
 import type { RuleBlock } from 'markdown-it/lib/parser_block.mjs';
-import type { RenderRule } from 'markdown-it/lib/renderer.mjs';
 import type StateBlock from 'markdown-it/lib/rules_block/state_block.mjs';
 
 const MARKER = ':';
@@ -110,14 +109,12 @@ function registerContainer(md: MarkdownIt, name: string, options: ContainerOptio
         alt: ['paragraph', 'reference', 'blockquote', 'list'],
     });
 
-    const renderOpen: RenderRule = (tokens, idx, _options, env, _self) => {
+    md.renderer.rules[`container_${name}_close`] = () => '</div>\n';
+    md.renderer.rules[`container_${name}_open`] = (tokens, idx, _options, env, _self) => {
         const info = tokens[idx]!.info.trim().slice(name.length).trim();
         const title = info ? `<div class="vp-${name}-title">${md.renderInline(info, env)}</div>\n` : '';
         return `<div class="vp-${name}">\n${title}`;
     };
-    const renderClose: RenderRule = () => '</div>\n';
-    md.renderer.rules[`container_${name}_open`] = renderOpen;
-    md.renderer.rules[`container_${name}_close`] = renderClose;
 }
 
 /**

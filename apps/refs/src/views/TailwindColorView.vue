@@ -5,13 +5,7 @@ import { ref } from 'vue';
 import Content from '#/layouts/Content.vue';
 
 const namespaces = ['text-', 'bg-', '--color-'];
-const scales = [
-    '50',
-    ...range(1, 10)
-        .map((h) => h * 100)
-        .map(String),
-    '950',
-];
+const scales = ['50', ...range(1, 10).map((h) => String(h * 100)), '950'];
 // prettier-ignore
 const colors = [
     'amber', 'blue', 'cyan', 'emerald', 'fuchsia', 'gray', 'green', 'indigo', 'lime',
@@ -26,10 +20,10 @@ const styleCardInner = ref('p-4 rounded-lg bg-slate-200 text-black');
 
 function handleSelection(e: PointerEvent) {
     const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(e.currentTarget as HTMLElement);
+    const selectionRange = document.createRange();
+    selectionRange.selectNodeContents(e.currentTarget as HTMLElement);
     selection?.removeAllRanges();
-    selection?.addRange(range);
+    selection?.addRange(selectionRange);
 }
 </script>
 
