@@ -50,7 +50,7 @@ pip show redis
 
 ### 2、查看包的 `setup.py` 或 `pyproject.toml`
 
-- 访问包的源代码（如 GitHub 仓库）或文档，查找 `extras_require` 部分。  
+- 访问包的源代码（如 GitHub 仓库）或文档，查找 `extras_require` 部分。\
   例如 redis-py 的官方文档会明确列出可选依赖项。
 - 对于已安装的包，可以通过 `pip inspect`（较新版本）或第三方工具（如 pipdeptree）分析依赖树：
   ```bash

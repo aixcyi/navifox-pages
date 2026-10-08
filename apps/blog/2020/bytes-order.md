@@ -17,7 +17,7 @@ import ByteOrderVisualizer from './ByteOrderVisualizer.vue';
 
 <hr style="margin-top: 48px"/>
 
-> 小端字节序：低位字节在前，高位字节在后。  
+> 小端字节序：低位字节在前，高位字节在后。\
 > 大端字节序：高位字节在前，低位字节在后。
 
 十进制整数 `67`，转换为字节集 `{ 67, 0, 0, 0 }` 储存，其再换算为整数的过程是：

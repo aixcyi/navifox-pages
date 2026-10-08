@@ -46,7 +46,7 @@ excerpt:
 
 1. 首先关闭软件。
 2. 右键点击桌面图标，选择菜单“打开文件所在位置”；如果只有“打开文件位置”，那么要在打开的窗口中选择选中的图标，再次右键“打开文件所在位置”。
-3. 现在应该处在 `C:\Program Files\JetBrains\PyCharm\bin` 或  
+3. 现在应该处在 `C:\Program Files\JetBrains\PyCharm\bin` 或\
    `C:\Program Files (x86)\JetBrains\PyCharm\bin` 文件夹里。
 4. 接着返回上一级文件夹，找到 `lib` 目录，点击进入。
 5. 将对应版本的 `resources_cn.jar` 或 `resources_zh_CN.jar` 放入到这个目录中，然后重新打开软件。

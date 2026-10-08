@@ -31,19 +31,19 @@ python: /usr/bin/python
 
 ### 2、修改脚本文件 {#ubuntu2}
 
-在首行添加 `#!/usr/bin/python` 表示通过绝对路径查找 Python，  
+在首行添加 `#!/usr/bin/python` 表示通过绝对路径查找 Python，\
 添加 `#!/usr/bin/env python3` 表示从环境变量查找。
 
 ### 3、添加执行权限 {#ubuntu3}
 
-用 `chmod u+x meow.py` 添加当前用户的执行权限；  
+用 `chmod u+x meow.py` 添加当前用户的执行权限；\
 用 `chmod u+x *.py` 为当前目录下所有脚本加权限。
 
 ### 4、尾声 {#ubuntu4}
 
 （此时已经可以输入 `./meow.py` 直接运行）
 
-如果只是临时使用，可以通过 `alias meow=/home/kitten/meow.py` 设置别名；  
+如果只是临时使用，可以通过 `alias meow=/home/kitten/meow.py` 设置别名；\
 如果只是永久使用，可以通过 `ln -s meow.py /usr/local/bin/meow` 创建符号链接。
 
 （此时已经可以输入 `meow` 直接运行）
@@ -63,15 +63,15 @@ Python 3.3+ Windows 安装包附带了一个叫 py.exe 的程序，可以 **自�
 
 ### 2、修改脚本文件 {#windows2}
 
-在文件首行添加具体的版本号（本地要先有），比如 `#!python3.7` ；  
-也可以直接指向绝对路径，比如 `#!C:\Program Files\Python37\python.exe` ；  
-虚拟环境中可以指向相对当前文件的路径，比如 `#!./venv/Scripts/python.exe` 可以不激活虚拟环境；  
+在文件首行添加具体的版本号（本地要先有），比如 `#!python3.7` ；\
+也可以直接指向绝对路径，比如 `#!C:\Program Files\Python37\python.exe` ；\
+虚拟环境中可以指向相对当前文件的路径，比如 `#!./venv/Scripts/python.exe` 可以不激活虚拟环境；\
 如果要跟 Linux 兼容，那么需要 `#!/usr/bin/env python3` 。
 
 ### 3、配置全局调用 {#windows3}
 
-首先需要确保可以全局调用 `py` 或 `py.exe` ，  
-然后将脚本目录追加到系统环境变量 `PATH` 中，  
+首先需要确保可以全局调用 `py` 或 `py.exe` ，\
+然后将脚本目录追加到系统环境变量 `PATH` 中，\
 或者将脚本放到 `PATH` 的其中一个目录里，比如 `C:\Windows` 。
 
 （此时可以在命令行输入 `meow.py` 直接运行）

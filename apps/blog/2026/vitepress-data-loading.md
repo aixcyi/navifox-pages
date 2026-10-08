@@ -21,13 +21,13 @@ excerpt:
 
 　　VitePress 官方文档把构建期数据处理分成**互不相通**的两套机制，这两套机制都在 Node 侧执行，并将结果序列化为 JSON 注入到客户端。
 
-|          |                           [页面数据钩子](https://vitepress.dev/zh/reference/site-config#transformpagedata)                            |                    [构建期数据加载](https://vitepress.dev/zh/guide/data-loading)                    |
-|:--------:|:-------------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------:|
-| **数据源**  |                   当前 Markdown<br/>顶部的 [_frontmatter_](https://vitepress.dev/zh/reference/frontmatter-config)                    |             一般是所有匹配的 Markdown，<br/>也可以是任意本地文件、<br/>任意远程接口响应……<br/>总之是加载器获取的任意数据              |
-|  **提供**  | 站点配置 ./.vitepress/config.ts 中的<br/>[`transformPageData()`](https://vitepress.dev/zh/reference/site-config#transformpagedata) 钩子 | 定义一个 [xxx.data.ts](https://vitepress.dev/zh/guide/data-loading)<br/>默认导出 `{ watch, load() }` |
-|  **取用**  |                         页面或组件内调用 [`useData()`](https://vitepress.dev/zh/reference/runtime-api#usedata)                          |                     页面或组件内直接导入<br/>`import { data } from 'xxx.data.ts';`                     |
-| **执行时机** |                                                每个页面编译时执行<br/>也就是 dev 与 build 均执行                                                |                               模块被构建、被请求时执行<br/>dev 下随 HMR 重新运行                               |
-|  **用途**  |                                                 侧边栏<br/>写作日期<br/>动态路由参数<br/>……                                                  |                            目录页<br/>归档页<br/>搜索索引<br/>RSS 生成<br/>……                            |
+|              |                            [页面数据钩子](https://vitepress.dev/zh/reference/site-config#transformpagedata)                             |                        [构建期数据加载](https://vitepress.dev/zh/guide/data-loading)                         |
+| :----------: | :-------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------: |
+|  **数据源**  |                     当前 Markdown<br/>顶部的 [_frontmatter_](https://vitepress.dev/zh/reference/frontmatter-config)                     | 一般是所有匹配的 Markdown，<br/>也可以是任意本地文件、<br/>任意远程接口响应……<br/>总之是加载器获取的任意数据 |
+|   **提供**   | 站点配置 ./.vitepress/config.ts 中的<br/>[`transformPageData()`](https://vitepress.dev/zh/reference/site-config#transformpagedata) 钩子 |     定义一个 [xxx.data.ts](https://vitepress.dev/zh/guide/data-loading)<br/>默认导出 `{ watch, load() }`     |
+|   **取用**   |                         页面或组件内调用 [`useData()`](https://vitepress.dev/zh/reference/runtime-api#usedata)                          |                        页面或组件内直接导入<br/>`import { data } from 'xxx.data.ts';`                        |
+| **执行时机** |                                            每个页面编译时执行<br/>也就是 dev 与 build 均执行                                            |                              模块被构建、被请求时执行<br/>dev 下随 HMR 重新运行                              |
+|   **用途**   |                                               侧边栏<br/>写作日期<br/>动态路由参数<br/>……                                               |                              目录页<br/>归档页<br/>搜索索引<br/>RSS 生成<br/>……                              |
 
 ## 页面数据钩子
 
@@ -69,12 +69,12 @@ export interface PageData {
 }
 ```
 
-|      字段      | 说明                                                                                                                                                                               |
-|:------------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   filePath   | 源 Markdown 文件的原始路径（相对 srcDir），虚拟页面（如 404 页）为空字符串。                                                                                                                                |
-| relativePath | 如果站点配置了 [rewrites](https://vitepress.dev/zh/reference/site-config#rewrites) 的话会[重写路由](https://vitepress.dev/zh/guide/routing#route-rewrites)，这个值是重写后的 path；没有配置时与 filePath 相同。   |
-|    title     | 将 _frontmatter_.title 作为 Markdown 解析为 HTML 后再剥离 HTML 反转义成 **纯文本**；如果没有，则取正文第一个标题。                                                                                                |
-| description  | 读取 _frontmatter_.description，如果没有则查找 _frontmatter_.head 里的 `meta[name=description]`；都没有则为空字符串。                                                                                   |
+|     字段     | 说明                                                                                                                                                                                                                                    |
+| :----------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   filePath   | 源 Markdown 文件的原始路径（相对 srcDir），虚拟页面（如 404 页）为空字符串。                                                                                                                                                            |
+| relativePath | 如果站点配置了 [rewrites](https://vitepress.dev/zh/reference/site-config#rewrites) 的话会[重写路由](https://vitepress.dev/zh/guide/routing#route-rewrites)，这个值是重写后的 path；没有配置时与 filePath 相同。                         |
+|    title     | 将 _frontmatter_.title 作为 Markdown 解析为 HTML 后再剥离 HTML 反转义成 **纯文本**；如果没有，则取正文第一个标题。                                                                                                                      |
+| description  | 读取 _frontmatter_.description，如果没有则查找 _frontmatter_.head 里的 `meta[name=description]`；都没有则为空字符串。                                                                                                                   |
 | lastUpdated  | _frontmatter_.lastUpdated 如果是 Date 实例则直接取用，如果不是 _false_ 就会取最后一次提交该文件的 git 时间戳；如果没有在站点配置启用 [lastUpdated](https://vitepress.dev/zh/reference/site-config#lastupdated) 选项则不会出现这个字段。 |
 
 ### 取用
