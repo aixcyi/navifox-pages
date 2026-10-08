@@ -2,7 +2,6 @@
 // 目前仅接管 Markdown，代码类文件仍由 oxfmt 直接负责。
 {
     "includes": ["**/*.md"],
-    "excludes": ["**/node_modules/", "**/dist", "**/.git", "**/temp"],
     "plugins": [
         "https://plugins.dprint.dev/markdown-0.22.1.wasm",
         "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm",

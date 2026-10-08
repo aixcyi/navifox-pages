@@ -10,13 +10,4 @@ export default defineConfig({
     env: {
         builtin: true,
     },
-    ignorePatterns: [
-        '**/node_modules/*',
-        '**/dist/*',
-        '**/*.md',
-        '.vscode/*',
-        '.idea/*',
-        '.agents/*',
-        '*.code-workspace',
-    ],
 });

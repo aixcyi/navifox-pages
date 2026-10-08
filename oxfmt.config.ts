@@ -12,13 +12,6 @@ export default defineConfig({
         sortScripts: true,
     },
     ignorePatterns: [
-        '**/node_modules/*',
-        '**/dist/*',
-        '**/*.md',
-        '**/*.svg',
-        '.vscode/*',
-        '.idea/*',
-        '.agents/*',
-        '*.code-workspace',
+        '**/*.md', // Markdown 文件由 dprint 接管
     ],
 });
