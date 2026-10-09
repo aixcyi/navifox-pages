@@ -1,8 +1,5 @@
 {
     "$schema": "https://json.schemastore.org/tsconfig",
     "extends": "@navifox/tsconfig/node.json",
-    "compilerOptions": {
-        "moduleResolution": "bundler"
-    },
     "include": ["src"]
 }
