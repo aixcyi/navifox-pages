@@ -21,6 +21,7 @@
     "devDependencies": {
         "@iconify-json/tabler": "catalog:",
         "@napi-rs/pinyin": "catalog:",
+        "@navifox/tsconfig": "workspace:*",
         "@types/markdown-it": "catalog:",
         "bestzip": "catalog:",
         "es-toolkit": "catalog:",

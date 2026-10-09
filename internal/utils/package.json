@@ -37,6 +37,7 @@
         "vue": "catalog:"
     },
     "devDependencies": {
+        "@navifox/tsconfig": "workspace:*",
         "@types/markdown-it": "catalog:",
         "vite": "catalog:"
     }

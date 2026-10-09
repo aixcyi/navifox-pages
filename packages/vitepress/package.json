@@ -32,6 +32,7 @@
         "path-to-regexp": "catalog:"
     },
     "devDependencies": {
+        "@navifox/tsconfig": "workspace:*",
         "@types/markdown-it": "catalog:",
         "@types/node": "catalog:",
         "vite": "catalog:",

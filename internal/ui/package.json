@@ -25,6 +25,7 @@
     },
     "devDependencies": {
         "@iconify/vue": "catalog:",
+        "@navifox/tsconfig": "workspace:*",
         "unplugin-icons": "catalog:",
         "vite": "catalog:",
         "vue-tsc": "catalog:"
