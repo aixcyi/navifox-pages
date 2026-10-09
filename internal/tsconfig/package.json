@@ -3,10 +3,11 @@
     "version": "0.0.0",
     "private": true,
     "files": [
+        "app-node.json",
+        "app-web.json",
         "base.json",
         "library.json",
         "node.json",
-        "web-app.json",
         "web.json"
     ],
     "type": "module",
