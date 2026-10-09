@@ -22,12 +22,13 @@ class ButtonFactory {
     readonly xSet: Function;
     readonly ySet: Function;
     readonly hasFill: boolean;
+    readonly blockRef: TemplateRef<any>;
+    readonly flairRef: TemplateRef<any>;
     readonly #listeners = new AbortController();
 
-    constructor(
-        readonly blockRef: TemplateRef<any>,
-        readonly flairRef: TemplateRef<any>,
-    ) {
+    constructor(blockRef: TemplateRef<any>, flairRef: TemplateRef<any>) {
+        this.blockRef = blockRef;
+        this.flairRef = flairRef;
         this.xSet = gsap.quickSetter(this.flair, 'xPercent');
         this.ySet = gsap.quickSetter(this.flair, 'yPercent');
         this.hasFill = this.block.classList.contains('button--fill');
