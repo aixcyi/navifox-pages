@@ -1,41 +1,41 @@
-# IDEs & AI
-/.idea/
-/.vscode/
-/.memory/
-/.agents/
-/.claude/
-/*.code-workspace
+# 基础规则
+/.*/
+/_*/
 /*.md
-/skills-lock.json
-!/navifox.code-workspace
+!/.github/
+!/CHANGELOG.md
+!/CHANGELOG.*.md
+!/CODE_OF_CONDUCT.md
+!/CONTRIBUTING.md
+!/PULL_REQUEST_TEMPLATE.md
 !/README.md
 !/README.*.md
-!/CHANGELOG.md
+!/SECURITY.md
+!/THIRD-PARTY-NOTICES.md
 
-# Environment
+# 手工编辑：环境配置、IDE配置、AI配置……
+/*.code-workspace
+/*.iml
 **/.env.local
 **/.env.*.local
-**/node_modules/
-/.venv/
 
-# Caches & Builds
+# 自动生成: 构建打包产物、缓存、环境、系统文件……
+**/__MACOSX/
 **/__pycache__/
 **/cache/
-**/dist/
 **/dist-ssr/
-**/dist.*
-/.pnpm-store/
-/zoo.*/
-
-# Scripts
-**/*.bat
-**/*.cmd
-**/*.ps1
-**/*.py
-**/*.sh
-**/*.bash
-
-# System
+**/dist/
+**/node_modules/
+**/.DS_Store
 **/desktop.ini
-**/.DS_Store/
-**/__MACOSX/
+**/dist.*
+
+# 在通用忽略规则之上，你可能需要考虑：
+# 1. 是否忽略 .env 和 .env.* 且 !.env.example 文件？
+# 2. 排除项目需要共享的 *.code-workspace 和 *.iml 配置。
+# 3. dist.* 文件是否排除了正常文件？
+# 4. 若要共享 AI 相关配置，忽略 skills-lock.json 文件吗？
+
+# 项目排除
+/zoo.*/
+!/navifox.code-workspace
