@@ -21,7 +21,7 @@ excerpt:
 
 ```vue :line-numbers [AiField.vue]
 <script lang="ts" setup>
-defineProps<{ prompt: string, code: string }>()
+defineProps<{ prompt: string; code: string; }>();
 </script>
 
 <template>
@@ -85,7 +85,7 @@ defineProps<{ prompt: string, code: string }>()
 
 ```vue :line-numbers [AiField.vue]
 <script lang="ts" setup>
-defineProps<{ prompt: string, code: string }>()
+defineProps<{ prompt: string; code: string; }>();
 </script>
 
 <template>
@@ -143,16 +143,16 @@ defineProps<{ prompt: string, code: string }>()
 
 ```vue :line-numbers [AiField.vue]
 <script lang="ts" setup>
-import {defineExpose, ref } from "vue"; 
+import { defineExpose, ref } from 'vue';
 const colors = ref({
     border: { normal: 'gray', focus: 'darkcyan' },
     prompt: {
         bg: { normal: 'darkgrey', focus: 'darkcyan' },
         text: { normal: '#ffffff7F', focus: 'cyan' },
     },
-})
-defineProps<{ prompt: string, code: string }>()
-defineExpose({ colors })
+});
+defineProps<{ prompt: string; code: string; }>();
+defineExpose({ colors });
 </script>
 
 <template>
@@ -186,15 +186,15 @@ defineExpose({ colors })
 
 ```vue :line-numbers [Home.vue]
 <script lang="ts" setup>
-import { onMounted, useTemplateRef } from "vue"; 
-const fields = useTemplateRef('field')
+import { onMounted, useTemplateRef } from 'vue';
+const fields = useTemplateRef('field');
 
 onMounted(() => {
     Array.from(fields.value?.values() || []).filter(Boolean).forEach(v => {
-        v!.colors.prompt.bg.focus = 'darkorange'
-        v!.colors.border.focus = 'orange'
-    })
-})
+        v!.colors.prompt.bg.focus = 'darkorange';
+        v!.colors.border.focus = 'orange';
+    });
+});
 </script>
 
 <template>

@@ -13,6 +13,7 @@
     ],
     // 数组顺序会决定插件优先级。
     "plugins": [
+        "npm:@dprint/typescript@0.96.1", // Markdown 内嵌 TypeScript、JavaScript
         "https://plugins.dprint.dev/g-plane/markup_fmt-v0.27.6.wasm", // SVG，XML，IML，Markdown 内嵌 Vue、HTML
         "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm", // YAML，Markdown frontmatter
         "https://plugins.dprint.dev/markdown-0.22.1.wasm", // Markdown
@@ -30,6 +31,14 @@
     // - https://dprint.dev/plugins/lax-markup/config/
     "markup": {
         "associations": ["**/*.iml"],
+    },
+    // TypeScript / JavaScript
+    // - 仅处理 Markdown 等文件内部的代码片段，单独的 TypeScript / JavaScript / JSX / TSX 文件仍由 oxfmt 处理。
+    // - https://dprint.dev/plugins/typescript/
+    // - https://dprint.dev/plugins/typescript/config/
+    "typescript": {
+        "semiColons": "always",
+        "quoteStyle": "preferSingle",
     },
     // Pretty YAML
     // - 仅处理 Markdown 等文件内部的 YAML 代码片段，单独的 YAML 文件仍由 oxfmt 处理。

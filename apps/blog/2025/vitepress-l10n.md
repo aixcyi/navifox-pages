@@ -30,20 +30,20 @@ excerpt:
 - “切换语言”在配置[国际化](https://vitepress.dev/zh/guide/i18n)后才会显示。
 
 ```typescript [.vitepress/config.ts]
-import { DefaultTheme, UserConfig } from 'vitepress'
+import { DefaultTheme, UserConfig } from 'vitepress';
 
 const configs: UserConfig<DefaultTheme.Config> = {
-  themeConfig: {
-    langMenuLabel: '切换语言',
-    returnToTopLabel: '回到顶部',
-    sidebarMenuLabel: '目录',
-    darkModeSwitchLabel: '颜色主题',
-    darkModeSwitchTitle: '切换到深色主题',
-    lightModeSwitchTitle: '切换到浅色主题',
-    outline: { label: '大纲' },
-    docFooter: { prev: '上一篇', next: '下一篇' },
-  },
-}
+    themeConfig: {
+        langMenuLabel: '切换语言',
+        returnToTopLabel: '回到顶部',
+        sidebarMenuLabel: '目录',
+        darkModeSwitchLabel: '颜色主题',
+        darkModeSwitchTitle: '切换到深色主题',
+        lightModeSwitchTitle: '切换到浅色主题',
+        outline: { label: '大纲' },
+        docFooter: { prev: '上一篇', next: '下一篇' },
+    },
+};
 ```
 
 ### 弹性配置
@@ -55,24 +55,24 @@ const configs: UserConfig<DefaultTheme.Config> = {
 - `editLink` 是[编辑链接](https://vitepress.dev/zh/reference/default-theme-edit-link)，显示在正文的左下角，是用于指向本页在托管仓库中的位置，方便贡献者快速编辑。
 
 ```typescript [.vitepress/config.ts]
-import { DefaultTheme, UserConfig } from 'vitepress'
+import { DefaultTheme, UserConfig } from 'vitepress';
 
 const configs: UserConfig<DefaultTheme.Config> = {
-  themeConfig: {
-    footer: {
-      message: '<a href="https://beian.miit.gov.cn/" target="_blank">粤 ICP 备 ********** 号</a>',
-      copyright: `Copyright © 2025 <a href="https://navifox.net/">路狐羽</a>`,
+    themeConfig: {
+        footer: {
+            message: '<a href="https://beian.miit.gov.cn/" target="_blank">粤 ICP 备 ********** 号</a>',
+            copyright: `Copyright © 2025 <a href="https://navifox.net/">路狐羽</a>`,
+        },
+        lastUpdated: {
+            text: '最后更新于：',
+            formatOptions: { dateStyle: 'full', timeStyle: 'medium' },
+        },
+        editLink: {
+            text: '前往 GitHub 编辑此页',
+            pattern: 'https://github.com/vuejs/vitepress/edit/main/docs/:path',
+        },
     },
-    lastUpdated: {
-      text: '最后更新于：',
-      formatOptions: { dateStyle: 'full', timeStyle: 'medium' }
-    },
-    editLink: {
-      text: '前往 GitHub 编辑此页',
-      pattern: 'https://github.com/vuejs/vitepress/edit/main/docs/:path',
-    },
-  },
-}
+};
 ```
 
 ### 404 页面
@@ -82,19 +82,20 @@ const configs: UserConfig<DefaultTheme.Config> = {
 而如果能接受自带的 404 页面样式，可以使用以下配置（对照着来）进行汉化：
 
 ```typescript [.vitepress/config.ts]
-import { DefaultTheme, UserConfig } from 'vitepress'
+import { DefaultTheme, UserConfig } from 'vitepress';
 
 const configs: UserConfig<DefaultTheme.Config> = {
-  themeConfig: {
-    notFound: {
-      title: 'PAGE NOT FOUND',
-      quote: "But if you don't change your direction, and if you keep looking, you may end up where you are heading.",
-      linkText: 'Take me home',
-      linkLabel: 'go to home',
-      code: '404',
-    }
-  },
-}
+    themeConfig: {
+        notFound: {
+            title: 'PAGE NOT FOUND',
+            quote:
+                "But if you don't change your direction, and if you keep looking, you may end up where you are heading.",
+            linkText: 'Take me home',
+            linkLabel: 'go to home',
+            code: '404',
+        },
+    },
+};
 ```
 
 ## 元数据
@@ -104,11 +105,11 @@ const configs: UserConfig<DefaultTheme.Config> = {
 如果要为页面 HTML 设置 `<html lang="zh-CN">` 标签，可以：
 
 ```typescript [.vitepress/config.ts]
-import { DefaultTheme, UserConfig } from 'vitepress'
+import { DefaultTheme, UserConfig } from 'vitepress';
 
 const configs: UserConfig<DefaultTheme.Config> = {
-  lang: 'zh-CN',
-}
+    lang: 'zh-CN',
+};
 ```
 
 ## Markdown
@@ -119,17 +120,17 @@ VitePress 支持的一种语法，使用一对 `:::` 定义，类似于使用一
 以下配置用于修改 VitePress 一些容器的 **默认** 标题；[GitHub 风格的警报](https://vitepress.dev/zh/guide/markdown#github-flavored-alerts)的标题不受该配置影响。
 
 ```typescript [.vitepress/config.ts]
-import { DefaultTheme, UserConfig } from 'vitepress'
+import { DefaultTheme, UserConfig } from 'vitepress';
 
 const configs: UserConfig<DefaultTheme.Config> = {
-  markdown: {
-    container: {
-      tipLabel: '提示',
-      warningLabel: '警告',
-      dangerLabel: '危险',
-      infoLabel: '信息',
-      detailsLabel: '详细信息',
+    markdown: {
+        container: {
+            tipLabel: '提示',
+            warningLabel: '警告',
+            dangerLabel: '危险',
+            infoLabel: '信息',
+            detailsLabel: '详细信息',
+        },
     },
-  },
-}
+};
 ```
