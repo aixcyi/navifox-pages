@@ -32,10 +32,11 @@ excerpt:
 ```python
 from django.core.cache import cache
 
+
 def logout(user):
     if user:
         cache.delete(f'token:{user.token}')
-        user.token = ""
+        user.token = ''
         user.save()
 ```
 

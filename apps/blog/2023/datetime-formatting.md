@@ -39,6 +39,7 @@ UnicodeEncodeError: 'locale' codec can't encode character '\u5e74' in position 2
 ```python
 from rest_framework import serializers
 
+
 class MemberInfoSerializer(serializers.ModelSerializer):
     create_at = serializers.DateTimeField(format='%Y/%m/%d')
     gender = serializers.BooleanField()
@@ -68,6 +69,7 @@ REST_FRAMEWORK = {
 ```python [serializers.py]
 from rest_framework import serializers
 
+
 class MemberInfoSerializer(serializers.ModelSerializer):
     birth = serializers.SerializerMethodField()
 
@@ -85,8 +87,8 @@ class MemberInfoSerializer(serializers.ModelSerializer):
 from datetime import date, datetime
 from rest_framework import serializers
 
-class MeowDateField(serializers.Field):
 
+class MeowDateField(serializers.Field):
     def to_representation(self, value: date) -> str:
         return value.strftime('%Y{0}%m{1}%d{2}').format(*'年月日')
 
@@ -102,6 +104,7 @@ class MeowDateField(serializers.Field):
 from contextlib import contextmanager
 import datetime
 import locale
+
 
 @contextmanager
 def localize(local_name: str, lc_var=locale.LC_ALL):

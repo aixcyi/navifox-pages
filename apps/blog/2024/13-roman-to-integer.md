@@ -84,10 +84,7 @@ class Solution:
 
     def romanToInt(self, s: str) -> int:
         digits = list(map(self.symbols.__getitem__, s))
-        return digits[-1] + sum(
-            -prev if prev < nuxt else prev
-            for prev, nuxt in zip(digits[:-1], digits[1:])
-        )
+        return digits[-1] + sum(-prev if prev < nuxt else prev for prev, nuxt in zip(digits[:-1], digits[1:]))
 
 
 sol = Solution()

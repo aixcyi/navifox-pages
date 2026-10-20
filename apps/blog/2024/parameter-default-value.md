@@ -28,18 +28,23 @@ excerpt:
 from typing import Any
 from django.db.models import IntegerChoices
 
+
 class ErrorCode(IntegerChoices):
     """
     自定义错误代码。
     """
+
     SUCCESS = 1, 'success.'
     DONE = 0, 'done.'
     FAIL = -1, 'fail, see message.'
 
-def response(data: Any = None,
-             code: ErrorCode = ErrorCode.FAIL,
-             message: str = None,
-             **kwargs):
+
+def response(
+    data: Any = None,
+    code: ErrorCode = ErrorCode.FAIL,
+    message: str = None,
+    **kwargs,
+):
     """
     构造项目自定义的 RESTful API 标准响应内容。
     """
@@ -49,6 +54,7 @@ def response(data: Any = None,
         'data': data,
         **kwargs,
     }
+
 
 body = response(message=None)
 ```
@@ -63,18 +69,23 @@ body = response(message=None)
 from typing import Any
 from django.db.models import IntegerChoices
 
+
 class ErrorCode(IntegerChoices):
     """
     自定义错误代码。
     """
+
     SUCCESS = 1, 'success.'
     DONE = 0, 'done.'
     FAIL = -1, 'fail, see message.'
 
-def response(data: Any = None,
-             code: ErrorCode = ErrorCode.FAIL,
-             message: str = ...,
-             **kwargs):
+
+def response(
+    data: Any = None,
+    code: ErrorCode = ErrorCode.FAIL,
+    message: str = ...,
+    **kwargs,
+):
     """
     构造项目自定义的 RESTful API 标准响应内容。
     """
@@ -85,6 +96,7 @@ def response(data: Any = None,
         'data': data,
         **kwargs,
     }
+
 
 body = response(message=None)
 ```

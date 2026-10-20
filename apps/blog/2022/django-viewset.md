@@ -55,8 +55,8 @@ Django 的 `View` 通过 `.dispatch()` 将接收到的 [`HttpRequest`](https://d
 ```python
 from django.views.generic.base import View
 
-class MeowView(View):
 
+class MeowView(View):
     # GET 请求将被转发到这个函数来处理
     def get(self, request, *args, **kwargs):
         pass
@@ -75,8 +75,7 @@ class MeowView(View):
 def dispatch(self, request, *args, **kwargs):
     # 将请求转发到同名类方法来处理
     if request.method.lower() in self.http_method_names:
-        handler = getattr(self, request.method.lower(),
-                          self.http_method_not_allowed)
+        handler = getattr(self, request.method.lower(), self.http_method_not_allowed)
     # 如果找不到，或请求方法是非法的，
     # 就转到 self.http_method_not_allowed() 处理。
     else:
@@ -109,8 +108,7 @@ def dispatch(self, request, *args, **kwargs):
 
         # 将请求转发到同名类方法来处理
         if request.method.lower() in self.http_method_names:
-            handler = getattr(self, request.method.lower(),
-                              self.http_method_not_allowed)
+            handler = getattr(self, request.method.lower(), self.http_method_not_allowed)
         # 如果找不到，或请求方法是非法的，
         # 就转到 self.http_method_not_allowed() 处理。
         else:

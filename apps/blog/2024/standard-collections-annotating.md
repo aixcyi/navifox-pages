@@ -35,13 +35,13 @@ set03: set[int] = {0, 1, 2, -1}
 ```python
 list04: list[int | str] = []
 list05: list[int | str] = [0]
-list06: list[int | str] = ["meow"]
-list07: list[int | str] = [0, "meow", 1, 2]
+list06: list[int | str] = ['meow']
+list07: list[int | str] = [0, 'meow', 1, 2]
 
 set04: set[int | str] = set()
 set05: set[int | str] = {0}
-set06: set[int | str] = {"meow"}
-set07: set[int | str] = {0, "meow", 1, 2}
+set06: set[int | str] = {'meow'}
+set07: set[int | str] = {0, 'meow', 1, 2}
 ```
 
 对于任意类型，两种标注是等价的：
@@ -49,11 +49,11 @@ set07: set[int | str] = {0, "meow", 1, 2}
 ```python
 import typing
 
-list08: list = [0, "meow", 1, 2]
-list09: list[typing.Any] = [0, "meow", 1, 2]
+list08: list = [0, 'meow', 1, 2]
+list09: list[typing.Any] = [0, 'meow', 1, 2]
 
-set08: set = {0, "meow", 1, 2}
-set09: set[typing.Any] = {0, "meow", 1, 2}
+set08: set = {0, 'meow', 1, 2}
+set09: set[typing.Any] = {0, 'meow', 1, 2}
 ```
 
 ## 字典 {#map}
@@ -62,8 +62,8 @@ set09: set[typing.Any] = {0, "meow", 1, 2}
 
 ```python
 dict01: dict[int, str] = {}
-dict02: dict[int, str] = {200: "OK"}
-dict03: dict[int, str] = {200: "OK", 404: "Not Found"}
+dict02: dict[int, str] = {200: 'OK'}
+dict03: dict[int, str] = {200: 'OK', 404: 'Not Found'}
 ```
 
 对于多种类型，需要通过 `typing.Union[A, B]` 或者 `A | B` 的形式进行联合，类似于[列表](#set)。
@@ -73,8 +73,8 @@ dict03: dict[int, str] = {200: "OK", 404: "Not Found"}
 ```python
 import typing
 
-dict04: dict = {200: "OK", "OK": 200}
-dict05: dict[typing.Any, typing.Any] = {200: "OK", "OK": 200}
+dict04: dict = {200: 'OK', 'OK': 200}
+dict05: dict[typing.Any, typing.Any] = {200: 'OK', 'OK': 200}
 ```
 
 ## 元组 {#tuple}
@@ -85,8 +85,8 @@ dict05: dict[typing.Any, typing.Any] = {200: "OK", "OK": 200}
 tuple01: tuple[()] = ()
 tuple02: tuple[int] = (0,)
 tuple03: tuple[int, int] = (0, 1)
-tuple04: tuple[int, int, str] = (0, 1, "meow")
-tuple05: tuple[int, int, str, int] = (0, 1, "meow", 2)
+tuple04: tuple[int, int, str] = (0, 1, 'meow')
+tuple05: tuple[int, int, str, int] = (0, 1, 'meow', 2)
 ```
 
 对于任意长度的值，需要按照 `tuple[TYPE, ...]` 的形式进行标注：
@@ -103,7 +103,7 @@ tuple08: tuple[int, ...] = (0, 1, 2)
 对于多种类型的任意长度元组，需要通过 `typing.Union[A, B]` 或者 `A | B` 的形式进行联合：
 
 ```python
-tuple09: tuple[int | str, ...] = (0, 1, "meow", 2)
+tuple09: tuple[int | str, ...] = (0, 1, 'meow', 2)
 ```
 
 对于任意类型的任意长度元组，以下两种标注是等价的：
@@ -111,6 +111,6 @@ tuple09: tuple[int | str, ...] = (0, 1, "meow", 2)
 ```python
 import typing
 
-tuple0A: tuple = (0, 1, "meow", 2)
-tuple0B: tuple[typing.Any, ...] = (0, 1, "meow", 2)
+tuple0A: tuple = (0, 1, 'meow', 2)
+tuple0B: tuple[typing.Any, ...] = (0, 1, 'meow', 2)
 ```

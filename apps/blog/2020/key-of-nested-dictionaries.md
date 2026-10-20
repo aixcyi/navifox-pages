@@ -35,6 +35,7 @@ excerpt:
 ```python :line-numbers
 dataset = dict()
 
+
 def update(first: str, second: str, third: str, fourth: str, /, value=None):
     if first not in dataset:
         dataset[first] = dict()

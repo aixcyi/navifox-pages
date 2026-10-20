@@ -78,7 +78,9 @@ def single_order_lock(timeout=3):
                 return view_func(request, *args, **kwargs)
             finally:
                 cache.delete(lock_key)  # 请求结束立即释放
+
         return wrapper
+
     return decorator
 ```
 

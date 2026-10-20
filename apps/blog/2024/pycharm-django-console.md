@@ -33,6 +33,7 @@ Search "console" by settings searcher if you are using English:
 
 ## 2、设置“启动脚本”
 
+<!-- dprint-ignore -->
 ```python
 import sys; print('Python %s on %s' % (sys.version, sys.platform))
 import django; print('Django %s' % django.get_version())

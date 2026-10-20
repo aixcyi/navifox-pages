@@ -60,6 +60,7 @@ def dec2n(x, charset):
         result += charset[quotient]
     return result[::-1]
 
+
 if __name__ == '__main__':
     print(dec2n(3500266221, '0123456789ABCDEF'))
     # 输出：D0A1D2ED
@@ -72,6 +73,7 @@ def dec2n(x, base, charset):
     if x < base:
         return charset[x]
     return dec2n(x // base, base, charset) + charset[x % base]
+
 
 if __name__ == '__main__':
     BASE16 = '0123456789ABCDEF'

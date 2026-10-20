@@ -27,7 +27,7 @@ class DateRange:
         self._start = start
         self._stop = stop
         if not start < stop:
-            raise ValueError("开始日期必须早于结束日期")
+            raise ValueError('开始日期必须早于结束日期')
 
     def copy(self):
         return DateRange(self._start, self._stop)
@@ -45,7 +45,7 @@ class DateRange:
         self._start = start
         self._stop = stop
         if not start < stop:
-            raise ValueError("开始日期必须早于结束日期")
+            raise ValueError('开始日期必须早于结束日期')
 
     def copy(self):
         return type(self)(self._start, self._stop)
@@ -65,7 +65,7 @@ class DateRange:
         self._start = start
         self._stop = stop
         if not start < stop:
-            raise ValueError("开始日期必须早于结束日期")
+            raise ValueError('开始日期必须早于结束日期')
 
     @classmethod
     def operate(cls, start, stop):

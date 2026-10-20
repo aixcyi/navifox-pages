@@ -36,6 +36,7 @@ class ModelBase(type):
     def __new__(cls, name, bases, attrs, **kwargs):
         return super().__new__(cls, name, bases, attrs)
 
+
 class Model(metaclass=ModelBase):
     pass
 ```
@@ -45,9 +46,11 @@ class Model(metaclass=ModelBase):
 ```python
 from django.db.models import Model
 
+
 class Goods(Model):
     class Meta:
         app_label = 'my_app'
+
 
 goods = Goods()
 ```

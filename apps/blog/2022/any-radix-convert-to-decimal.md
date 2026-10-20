@@ -54,7 +54,7 @@ $$
 十六进制整数 `D0A1D2ED` 长度为8，权重的幂是0~7，因此可以使用 [`range(n)`](https://docs.python.org/zh-cn/3/library/functions.html#func-range) 生成一个 `[0,n)` 的递增数列作为权重的幂。
 
 ```python
-integer = "D0A1D2ED"
+integer = 'D0A1D2ED'
 length = len(integer)  # length == 8
 powers = range(length)  # list(powers) == [0, 1, 2, 3, 4, 5, 6, 7]
 ```
@@ -62,8 +62,8 @@ powers = range(length)  # list(powers) == [0, 1, 2, 3, 4, 5, 6, 7]
 十六进制对应的十进制，刚好是字符在字符集中的位置，比如 `0` 在第0个位置，`A` 在第10个位置。使用字符串的方法 [`index()`](https://docs.python.org/zh-cn/3/library/stdtypes.html#str.index) 即可实现。
 
 ```python
-integer = "D0A1D2ED"
-charset = "0123456789ABCDEF"
+integer = 'D0A1D2ED'
+charset = '0123456789ABCDEF'
 digits = [charset.index(char) for char in integer]
 # digits == [13, 0, 10, 1, 13, 2, 14, 13]
 # 对应的字符：  D  0   A  1   D  2   E   D
@@ -72,8 +72,8 @@ digits = [charset.index(char) for char in integer]
 接下来需要将十进制和权重使用 [`zip()`](https://docs.python.org/zh-cn/3/library/functions.html#zip) 组合在一起，方便后续计算。注意权重和十进制的顺序是相反的。因为权重的底数是固定值，所以这里不添加到组合中。
 
 ```python
-integer = "D0A1D2ED"
-charset = "0123456789ABCDEF"
+integer = 'D0A1D2ED'
+charset = '0123456789ABCDEF'
 digits = [charset.index(char) for char in integer][::-1]
 # digits = [13, 14, 2, 13, 1, 10, 0, 13]
 
@@ -107,8 +107,8 @@ lambda pair: pair[0] * 16 ** pair[1]
 使用 [`map()`](https://docs.python.org/zh-cn/3/library/functions.html#map) 将 `pair` 求值为 `product`。map 作动词即为映射，这里便是将这个关系应用在每一个元素上，得到计算后的值。
 
 ```python
-integer = "D0A1D2ED"
-charset = "0123456789ABCDEF"
+integer = 'D0A1D2ED'
+charset = '0123456789ABCDEF'
 digits = [charset.index(char) for char in integer][::-1]
 # digits = [13, 14, 2, 13, 1, 10, 0, 13]
 
@@ -133,7 +133,7 @@ summary = sum(products)
 
 ```python
 def n2hex(integer):
-    charset = "0123456789ABCDEF"
+    charset = '0123456789ABCDEF'
     digits = [charset.index(char) for char in integer][::-1]
     powers = range(len(integer))
     pairs = zip(digits, powers)
@@ -160,10 +160,12 @@ def n2dec(integer, charset):
 ```python
 def n2dec(x, charset):
     base = len(charset)
-    return sum(map(
-        lambda p: p[0] * base ** p[1],
-        zip([charset.index(c) for c in x][::-1], range(len(x))),
-    ))
+    return sum(
+        map(
+            lambda p: p[0] * base ** p[1],
+            zip([charset.index(c) for c in x][::-1], range(len(x))),
+        )
+    )
 ```
 
 ## 负数进制转换
@@ -175,9 +177,11 @@ def n2dec(x, charset):
     base = len(charset)
     negative = x.startswith('-')  # 检测是否为负号开头
     x = x[1:] if negative else x  # 去掉开头的负号
-    i = sum(map(
-        lambda p: p[0] * base ** p[1],
-        zip([charset.index(c) for c in x][::-1], range(len(x))),
-    ))
+    i = sum(
+        map(
+            lambda p: p[0] * base ** p[1],
+            zip([charset.index(c) for c in x][::-1], range(len(x))),
+        )
+    )
     return -i if negative else i
 ```

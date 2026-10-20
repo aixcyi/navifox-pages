@@ -89,7 +89,6 @@ M             1000
 
 ```python :line-numbers
 class Solution:
-
     def intToRoman(self, num: int) -> int:
         result = []
         for power, digit in enumerate(str(num)[::-1]):

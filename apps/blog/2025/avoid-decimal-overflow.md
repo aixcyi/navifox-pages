@@ -82,6 +82,7 @@ print(Decimal(0.3))
 ```python [models.py]
 from django.db import models
 
+
 class Order(models.Model):
     ...
     discount = models.DecimalField(max_digits=12, decimal_places=2)

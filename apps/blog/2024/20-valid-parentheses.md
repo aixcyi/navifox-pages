@@ -53,7 +53,6 @@ excerpt:
 
 ```python :line-numbers
 class Solution:
-
     def isValid(self, s: str) -> bool:
         lasts = []
         for c in s:
@@ -73,7 +72,7 @@ class Solution:
 
 
 sol = Solution()
-assert sol.isValid("()") is True
-assert sol.isValid("()[]{}") is True
-assert sol.isValid("(]") is False
+assert sol.isValid('()') is True
+assert sol.isValid('()[]{}') is True
+assert sol.isValid('(]') is False
 ```

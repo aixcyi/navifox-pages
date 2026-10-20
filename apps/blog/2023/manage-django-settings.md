@@ -43,7 +43,7 @@ Django 就是在启动时通过这个包路径导入对应的配置代码，构�
 from service.settings import *
 
 DEBUG = True
-SECRET_KEY = "He110, me0w."
+SECRET_KEY = 'He110, me0w.'
 ALLOWED_HOSTS = [
     '*',
 ]

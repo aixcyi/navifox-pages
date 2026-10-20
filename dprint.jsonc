@@ -13,6 +13,7 @@
     ],
     // 数组顺序会决定插件优先级。
     "plugins": [
+        "npm:@dprint/ruff@0.11.1", // Markdown 内嵌 Python
         "npm:@dprint/typescript@0.96.1", // Markdown 内嵌 TypeScript、JavaScript
         "https://plugins.dprint.dev/g-plane/markup_fmt-v0.27.6.wasm", // SVG，XML，IML，Markdown 内嵌 Vue、HTML
         "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm", // YAML，Markdown frontmatter
@@ -31,6 +32,14 @@
     // - https://dprint.dev/plugins/lax-markup/config/
     "markup": {
         "associations": ["**/*.iml"],
+    },
+    // Python
+    // - 仅处理 Markdown 等文件内部的代码片段，项目短期内不会有单独的 Python 文件。
+    // - https://dprint.dev/plugins/markdown/
+    // - https://dprint.dev/plugins/markdown/config/
+    "ruff": {
+        "quoteStyle": "single",
+        "docstringCodeFormat": true,
     },
     // TypeScript / JavaScript
     // - 仅处理 Markdown 等文件内部的代码片段，单独的 TypeScript / JavaScript / JSX / TSX 文件仍由 oxfmt 处理。

@@ -81,10 +81,13 @@ class OrderConsumer(AsyncWebsocketConsumer):
         await self.channel_layer.group_discard(self.room_name, self.channel_name)
 
     async def receive(self, text_data=None, bytes_data=None):
-        await self.channel_layer.group_send(self.room_name, dict(
-            type='send_data_to_frontend',
-            data=text_data,
-        ))
+        await self.channel_layer.group_send(
+            self.room_name,
+            dict(
+                type='send_data_to_frontend',
+                data=text_data,
+            ),
+        )
 
     async def send_data_to_frontend(self, event):
         await self.send(text_data=json.dumps(event['data'], ensure_ascii=False))
@@ -131,7 +134,7 @@ from django.urls import re_path
 from your_app.consumers import OrderConsumer
 
 urlpatterns = [
-    re_path(r"ws/order/(?P<biz>[a-z0-9]{32})/$", OrderConsumer.as_asgi()),
+    re_path(r'ws/order/(?P<biz>[a-z0-9]{32})/$', OrderConsumer.as_asgi()),
 ]
 ```
 
@@ -149,12 +152,12 @@ from your_app.routings import urlpatterns
 
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'your_project.settings')
 
-application = ProtocolTypeRouter({
-    "http": get_asgi_application(),
-    "websocket": AllowedHostsOriginValidator(
-        AuthMiddlewareStack(URLRouter(urlpatterns))
-    ),
-})
+application = ProtocolTypeRouter(
+    {
+        'http': get_asgi_application(),
+        'websocket': AllowedHostsOriginValidator(AuthMiddlewareStack(URLRouter(urlpatterns))),
+    }
+)
 ```
 
 以及
@@ -164,7 +167,7 @@ ASGI_APPLICATION = 'your_project.asgi.application'
 
 INSTALLED_APPS = [
     'daphne',
-    ...
+    # ...
 ]
 ```
 
@@ -180,10 +183,10 @@ pip install channels-redis
 
 ```python [./your_project/settings.py]
 CHANNEL_LAYERS = {
-    "default": dict(
-        BACKEND="channels_redis.core.RedisChannelLayer",
+    'default': dict(
+        BACKEND='channels_redis.core.RedisChannelLayer',
         CONFIG={
-            "hosts": [("127.0.0.1", 6379)],
+            'hosts': [('127.0.0.1', 6379)],
         },
     ),
 }
@@ -196,6 +199,7 @@ from asgiref.sync import async_to_sync
 from channels.layers import get_channel_layer
 from rest_framework.decorators import api_view
 
+
 @api_view(['POST'])
 def callback(request, biz: str):
     channel_layer = get_channel_layer()
@@ -203,8 +207,8 @@ def callback(request, biz: str):
         f'order_{order.biz}',
         dict(
             type='send_data_to_frontend',
-            data={ 'biz': biz, 'paid': True },
-        )
+            data={'biz': biz, 'paid': True},
+        ),
     )
 ```
 
