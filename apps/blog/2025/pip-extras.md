@@ -4,10 +4,10 @@ outline: deep
 createAt: 2025-04-11 14:53
 category: 技术
 tags:
-  - pip
+    - pip
 excerpt:
-  pip 支持通过方括号语法（如 `redis[hiredis]`）安装带有可选依赖项的包，这一功能被称为
-  Extras 或 Optional Dependencies。本文介绍了该功能的引入时间，并给出了查看具体依赖的方法。
+    pip 支持通过方括号语法（如 `redis[hiredis]`）安装带有可选依赖项的包，这一功能被称为
+    Extras 或 Optional Dependencies。本文介绍了该功能的引入时间，并给出了查看具体依赖的方法。
 ---
 
 # pip 额外依赖

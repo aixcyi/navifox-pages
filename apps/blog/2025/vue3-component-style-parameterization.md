@@ -4,9 +4,9 @@ outline: deep
 createAt: 2025-08-13 10:14
 category: 开发
 tags:
-  - Vue3
+    - Vue3
 excerpt:
-  有时候可能希望同一个 Vue 组件有不同的颜色（样式），本文对比了两种实现方法。
+    有时候可能希望同一个 Vue 组件有不同的颜色（样式），本文对比了两种实现方法。
 ---
 
 # Vue 3 组件样式参数化
@@ -25,11 +25,11 @@ defineProps<{ prompt: string, code: string }>()
 </script>
 
 <template>
-<code class="ai-field">
-    <span class="prompt">{{ prompt }}</span>
-    <div class="content" contenteditable="plaintext-only">{{ code }}</div>
-    <button class="operation">复制</button>
-</code>
+    <code class="ai-field">
+        <span class="prompt">{{ prompt }}</span>
+        <div class="content" contenteditable="plaintext-only">{{ code }}</div>
+        <button class="operation">复制</button>
+    </code>
 </template>
 
 <style lang="css" scoped>
@@ -60,11 +60,11 @@ defineProps<{ prompt: string, code: string }>()
 
 ```vue :line-numbers [Home.vue]
 <template>
-<div class="container">
-    <ai-field prompt="昵称" code="路狐羽" />
-    <ai-field prompt="ＩＤ" code="aixcyi" />
-    <ai-field prompt="链接" code="https://navifox.net/" />
-</div>
+    <div class="container">
+        <ai-field prompt="昵称" code="路狐羽" />
+        <ai-field prompt="ＩＤ" code="aixcyi" />
+        <ai-field prompt="链接" code="https://navifox.net/" />
+    </div>
 </template>
 
 <style lang="css" scoped>
@@ -89,11 +89,11 @@ defineProps<{ prompt: string, code: string }>()
 </script>
 
 <template>
-<code class="ai-field">
-    <span class="prompt">{{ prompt }}</span>
-    <div class="content" contenteditable="plaintext-only">{{ code }}</div>
-    <button class="operation">复制</button>
-</code>
+    <code class="ai-field">
+        <span class="prompt">{{ prompt }}</span>
+        <div class="content" contenteditable="plaintext-only">{{ code }}</div>
+        <button class="operation">复制</button>
+    </code>
 </template>
 
 <style lang="css" scoped>
@@ -119,11 +119,11 @@ defineProps<{ prompt: string, code: string }>()
 
 ```vue :line-numbers [Home.vue]
 <template>
-<div class="container">
-    <ai-field prompt="昵称" code="路狐羽" />
-    <ai-field prompt="ＩＤ" code="aixcyi" />
-    <ai-field prompt="链接" code="https://navifox.net/" />
-</div>
+    <div class="container">
+        <ai-field prompt="昵称" code="路狐羽" />
+        <ai-field prompt="ＩＤ" code="aixcyi" />
+        <ai-field prompt="链接" code="https://navifox.net/" />
+    </div>
 </template>
 
 <style lang="css" scoped>
@@ -156,11 +156,11 @@ defineExpose({ colors })
 </script>
 
 <template>
-<code class="ai-field">
-    <span class="prompt">{{ prompt }}</span>
-    <div class="content" contenteditable="plaintext-only">{{ code }}</div>
-    <button class="operation">复制</button>
-</code>
+    <code class="ai-field">
+        <span class="prompt">{{ prompt }}</span>
+        <div class="content" contenteditable="plaintext-only">{{ code }}</div>
+        <button class="operation">复制</button>
+    </code>
 </template>
 
 <style lang="css" scoped>
@@ -198,10 +198,10 @@ onMounted(() => {
 </script>
 
 <template>
-<div class="container">
-    <ai-field ref="field" prompt="昵称" code="路狐羽" />
-    <ai-field ref="field" prompt="ＩＤ" code="aixcyi" />
-    <ai-field ref="field" prompt="链接" code="https://navifox.net/" />
-</div>
+    <div class="container">
+        <ai-field ref="field" prompt="昵称" code="路狐羽" />
+        <ai-field ref="field" prompt="ＩＤ" code="aixcyi" />
+        <ai-field ref="field" prompt="链接" code="https://navifox.net/" />
+    </div>
 </template>
 ```

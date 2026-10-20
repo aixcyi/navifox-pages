@@ -4,10 +4,10 @@ outline: deep
 createAt: 2025-05-31 22:26
 category: 开发
 tags:
-  - Python3
-  - 类型系统
+    - Python3
+    - 类型系统
 excerpt:
-  '在有些情况下，你可能需要在访问 **不同的字典对象** 时抛出不同的 `KeyError` 来进行不同的提示。'
+    '在有些情况下，你可能需要在访问 **不同的字典对象** 时抛出不同的 `KeyError` 来进行不同的提示。'
 ---
 
 # 针对不同对象抛出不同 KeyError

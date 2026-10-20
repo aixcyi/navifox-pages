@@ -3,13 +3,13 @@ title: 避免 Decimal 溢出
 createAt: 2025-01-14 14:49
 category: 开发
 tags:
-  - Django
-  - 序列化
-  - 测试
-  - Python3
-  - 小数
+    - Django
+    - 序列化
+    - 测试
+    - Python3
+    - 小数
 excerpt:
-  后端使用 Decimal 时，前端应当配合传递 string 而非 number，否则会从数据源就可能出现过长的小数，导致排查链路过长或者问题反复出现。
+    后端使用 Decimal 时，前端应当配合传递 string 而非 number，否则会从数据源就可能出现过长的小数，导致排查链路过长或者问题反复出现。
 ---
 
 # 避免 Decimal 溢出

@@ -3,12 +3,12 @@ title: PyCharm 配置 Django 控制台
 createAt: 2024-01-24 16:28
 category: 技术
 tags:
-  - JetBrains IDE
-  - Django
-  - shell
-  - 配置
+    - JetBrains IDE
+    - Django
+    - shell
+    - 配置
 excerpt:
-  PyCharm 社区版并没有 Django 控制台，本文提供了将 Python 控制台配置为 Django 控制台的方法。
+    PyCharm 社区版并没有 Django 控制台，本文提供了将 Python 控制台配置为 Django 控制台的方法。
 ---
 
 # PyCharm 配置 Django 控制台

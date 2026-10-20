@@ -5,11 +5,11 @@ createAt: 2023-12-22 11:03
 updateAt: 2024-12-27 17:54
 category: 开发
 tags:
-  - 类型系统
-  - 设计
-  - Python3
+    - 类型系统
+    - 设计
+    - Python3
 excerpt:
-  一次关于 Python 类型（type）、类（class）、对象（object）的思考。
+    一次关于 Python 类型（type）、类（class）、对象（object）的思考。
 ---
 
 # 类与类型

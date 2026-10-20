@@ -5,10 +5,10 @@ outline: deep
 createAt: 2022-10-11 11:52
 category: 开发
 tags:
-  - Django
+    - Django
 excerpt:
-  浅析 [Django](https://docs.djangoproject.com/zh-hans/5.2/topics/class-based-views/)
-  与 [Django REST Framework](https://www.django-rest-framework.org/api-guide/views/) 两个框架视图类的脉络。
+    浅析 [Django](https://docs.djangoproject.com/zh-hans/5.2/topics/class-based-views/)
+    与 [Django REST Framework](https://www.django-rest-framework.org/api-guide/views/) 两个框架视图类的脉络。
 ---
 
 # 浅析 Django 及衍生的类视图
