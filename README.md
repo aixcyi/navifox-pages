@@ -12,6 +12,9 @@
 
 ## 开始
 
+> [!IMPORTANT]
+> 项目所依赖的 dprint 体积较大，大约 10 MB，首次安装前可能需要先配置镜像源（npm registry）以避免下载缓慢。
+
 1. 切换到 pnpm 11 版本；只安装了 npm 的话可以通过 `corepack enable pnpm` 来安装 pnpm。
 2. 在项目根目录下使用 `pnpm install` 安装所有依赖。
 3. 参见下文[工作流](#工作流)一节运行本地开发服务，例如 `pnpm run dev:docs`。

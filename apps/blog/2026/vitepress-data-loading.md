@@ -217,6 +217,7 @@ import { data as posts } from './posts.data.js';
 gray-matter 的提取只是把这段文字复制进 `excerpt` 字段，并不会把它从正文中移除；而
 VitePress 渲染管线又没有内置的"隐藏摘要区"机制，因此简介部分会原样溢出到正文（连分隔符本身也会渲染成一条水平线），这个参数形同虚设。
 
+<!-- dprint-ignore -->
 ```markdown
 ---
 title: 标题

@@ -1,13 +1,14 @@
-# 仅约束 blob 的 EOL 为 LF，执行 git add 时会自动归一化；
-# 不设置 eol 属性，即不约束 checkout 后磁盘文件中的换行符。
-* text=auto
+# 仓库 blob 与不同操作系统下 checkout 出的文件都固定用 LF 换行。
+* text=auto eol=lf
 
 # 二进制文件：禁止任何换行符转换与文本猜测
-*.gif binary
-*.ico binary
-*.jpeg binary
-*.jpg binary
-*.png binary
-*.ttf binary
-*.webp binary
+# 图片文件
+*.gif   binary
+*.ico   binary
+*.jpeg  binary
+*.jpg   binary
+*.png   binary
+*.webp  binary
+# 字体文件
+*.ttf   binary
 *.woff2 binary

@@ -4,6 +4,7 @@ packages:
     - apps/*
     - '!**/test/**'
 allowBuilds:
+    dprint: true
     vue-demi: true
 overrides:
     vite: 'catalog:'
@@ -45,6 +46,7 @@ catalog:
     '@vueuse/integrations': ^14.3.0
     bestzip: ^3.0.1
     date-fns: ^4.4.0
+    dprint: ^0.64.0
     es-toolkit: ^1.49.0
     genshin-db: ^5.2.13
     glob: ^13.0.6

@@ -16,8 +16,8 @@
         "dev:hei": "pnpm --filter @navifox/hei run dev --host",
         "dev:refs": "pnpm --filter @navifox/refs run dev --host",
         "dev:www": "pnpm --filter @navifox/www run dev --host",
-        "format": "oxfmt",
-        "format:check": "oxfmt --check",
+        "format": "oxfmt && dprint fmt",
+        "format:check": "oxfmt --check && dprint check",
         "lint": "oxlint",
         "lint:fix": "oxlint --fix",
         "migrate": "pnpm dlx codemod pnpm/catalog && pnpm run format",
@@ -38,6 +38,7 @@
     "devDependencies": {
         "@navifox/tsconfig": "workspace:*",
         "@types/node": "catalog:",
+        "dprint": "catalog:",
         "oxfmt": "catalog:",
         "oxlint": "catalog:",
         "syncpack": "catalog:",

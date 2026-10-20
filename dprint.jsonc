@@ -1,22 +1,41 @@
-// https://dprint.dev
-// 目前仅接管 Markdown，代码类文件仍由 oxfmt 直接负责。
 {
-    "includes": ["**/*.md"],
-    "plugins": [
-        "https://plugins.dprint.dev/markdown-0.22.1.wasm",
-        "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm",
+    // dprint 是本项目的辅格式化器。
+    // https://dprint.dev
+    "$schema": "https://dprint.dev/schemas/v0.json",
+    "lineWidth": 120,
+    "indentWidth": 4,
+    "newLineKind": "lf",
+    "includes": [
+        "**/*.iml", // JetBrains IDE 的 XML 格式配置。oxfmt 不支持 XML。
+        "**/*.md",
+        "**/*.svg", // 受 XML 语法约束。oxfmt 只能关联到更宽松的 HTML 而不能关联到严格的 XML。
+        "**/*.xml",
     ],
+    // 数组顺序会决定插件优先级。
+    "plugins": [
+        "https://plugins.dprint.dev/g-plane/markup_fmt-v0.27.6.wasm", // SVG，XML，IML，Markdown 内嵌 Vue、HTML
+        "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm", // YAML，Markdown frontmatter
+        "https://plugins.dprint.dev/markdown-0.22.1.wasm", // Markdown
+    ],
+    // Markdown
+    // - frontmatter 会委托给 Pretty YAML 格式化。
+    // - https://dprint.dev/plugins/markdown/
+    // - https://dprint.dev/plugins/markdown/config/
     "markdown": {
-        // frontmatter 会交给 pretty_yaml 格式化。
-        "lineWidth": 120,
         "textWrap": "maintain", // 不重排段落文本
-        "newLineKind": "auto", // 按文件现有换行符输出，兼容不同系统
     },
-    // pretty_yaml（g-plane）配置。
+    // Lax Markup
+    // - 也会处理 Markdown 内的 Vue、HTML 等代码。
+    // - https://dprint.dev/plugins/lax-markup/
+    // - https://dprint.dev/plugins/lax-markup/config/
+    "markup": {
+        "associations": ["**/*.iml"],
+    },
+    // Pretty YAML
+    // - 仅处理 Markdown 等文件内部的 YAML 代码片段，单独的 YAML 文件仍由 oxfmt 处理。
+    // - https://dprint.dev/plugins/pretty_yaml/
+    // - https://dprint.dev/plugins/pretty_yaml/config/
     "yaml": {
-        "indentWidth": 2,
-        "printWidth": 120,
-        "lineBreak": "lf",
         "quotes": "preferSingle",
     },
 }

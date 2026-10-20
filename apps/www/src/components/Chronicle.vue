@@ -52,6 +52,7 @@ import AiTimelineItem from '#/components/AiTimelineItem.vue';
             </Markdown>
         </AiTimelineItem>
         <AiTimelineItem color="#FF7F27" :moment="newDate(2026, 8, 13)" markdown>
+            <!-- prettier-ignore -->
             蓝色大肥鱼推出 __DeepSeek-V4-Pro-0813__ 和
             [**DeepSeek Harness**](https://github.com/deepseek-ai/deepseek-harness/)
             大烧货，自此开始深度使用 AI Coding，一发不可收拾。

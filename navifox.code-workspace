@@ -1,6 +1,8 @@
 {
     "settings": {
+        // 编辑器设置
         "editor.defaultFormatter": "oxc.oxc-vscode",
+        // 代码类文件
         "html.format.indentInnerHtml": false,
         "html.format.wrapAttributes": "preserve-aligned",
         "css.format.spaceAroundSelectorSeparator": true,
@@ -12,69 +14,43 @@
         "js/ts.tsdk.path": "./node_modules/typescript/lib",
         "vue.editor.focusMode": true,
         "vue.format.template.initialIndent": false,
+        // 配置类文件
+        "json.schemaDownload.trustedDomains": {
+            "https://dprint.dev/": true,
+        },
         "[yaml]": {
             "editor.defaultFormatter": "oxc.oxc-vscode",
         },
+        // 文档类文件
+        "[markdown]": {
+            "editor.defaultFormatter": "dprint.dprint",
+        },
     },
     "folders": [
-        {
-            "name": "@navifox/www",
-            "path": "./apps/www",
-        },
-        {
-            "name": "@navifox/blog",
-            "path": "./apps/blog",
-        },
-        {
-            "name": "@navifox/docs",
-            "path": "./apps/docs",
-        },
-        {
-            "name": "@navifox/refs",
-            "path": "./apps/refs",
-        },
-        {
-            "name": "@navifox/hei",
-            "path": "./apps/hei",
-        },
-        {
-            "name": "@navifox/vitepress",
-            "path": "./packages/vitepress",
-        },
-        {
-            "name": "@navifox/constants",
-            "path": "./internal/constants",
-        },
-        {
-            "name": "@navifox/styles",
-            "path": "./internal/styles",
-        },
-        {
-            "name": "@navifox/tsconfig",
-            "path": "./internal/tsconfig",
-        },
-        {
-            "name": "@navifox/types",
-            "path": "./internal/types",
-        },
-        {
-            "name": "@navifox/ui",
-            "path": "./internal/ui",
-        },
-        {
-            "name": "@navifox/utils",
-            "path": "./internal/utils",
-        },
-        {
-            "name": "根目录",
-            "path": ".",
-        },
+        // 应用
+        { "name": "@navifox/www", "path": "./apps/www" },
+        { "name": "@navifox/blog", "path": "./apps/blog" },
+        { "name": "@navifox/docs", "path": "./apps/docs" },
+        { "name": "@navifox/refs", "path": "./apps/refs" },
+        { "name": "@navifox/hei", "path": "./apps/hei" },
+        // 可公开包
+        { "name": "@navifox/vitepress", "path": "./packages/vitepress" },
+        // 非公开包
+        { "name": "@navifox/constants", "path": "./internal/constants" },
+        { "name": "@navifox/styles", "path": "./internal/styles" },
+        { "name": "@navifox/tsconfig", "path": "./internal/tsconfig" },
+        { "name": "@navifox/types", "path": "./internal/types" },
+        { "name": "@navifox/ui", "path": "./internal/ui" },
+        { "name": "@navifox/utils", "path": "./internal/utils" },
+        // 其它
+        { "name": "根目录", "path": "." },
     ],
     "extensions": {
         "recommendations": [
             "Vue.volar",
             "antfu.pnpm-catalog-lens",
             "bradlc.vscode-tailwindcss",
+            "dprint.dprint",
             "oxc.oxc-vscode",
             // ...
         ],
