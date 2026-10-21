@@ -31,7 +31,8 @@
         "syncpack:lint": "syncpack lint",
         "syncpack:list": "syncpack list",
         "typecheck": "pnpm -r run typecheck",
-        "upgrade:check": "pnpm dlx taze --recursive",
+        "update": "pnpm dlx taze --recursive",
+        "update:full": "pnpm dlx taze major --recursive",
         "upgrade:minor": "pnpm dlx taze minor -w --recursive",
         "upgrade:patch": "pnpm dlx taze patch -w --recursive"
     },
