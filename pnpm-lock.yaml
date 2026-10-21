@@ -320,8 +320,8 @@ catalogs:
       specifier: ^1.49.0
       version: 1.49.0
     genshin-db:
-      specifier: ^5.2.13
-      version: 5.2.13
+      specifier: ^5.2.14
+      version: 5.2.14
     glob:
       specifier: ^13.0.6
       version: 13.0.6
@@ -711,7 +711,7 @@ importers:
         version: 3.0.1
       genshin-db:
         specifier: 'catalog:'
-        version: 5.2.13
+        version: 5.2.14
       typescript:
         specifier: 'catalog:'
         version: 5.9.3
@@ -2372,8 +2372,8 @@ packages:
   fuzzysort@1.9.0:
     resolution: {integrity: sha512-MOxCT0qLTwLqmEwc7UtU045RKef7mc8Qz8eR4r2bLNEq9dy/c3ZKMEFp6IEst69otkQdFZ4FfgH2dmZD+ddX1g==}
 
-  genshin-db@5.2.13:
-    resolution: {integrity: sha512-0oedxYGyhUYJRvLvuFStC9rF7wvnJEtIJgPoWq4CEABdWFB/GnJNu1VBRLBqOLaOrtSbUkmMpXO140VeLlMSHA==}
+  genshin-db@5.2.14:
+    resolution: {integrity: sha512-ynW5TYaEKJJOCUghETzv0CAe3OPUgtoKMWHxnpca9zyyrPmzEsYg4ATbplbdAh3ED0cc4fwLm83HxMquCGKX6w==}
 
   get-caller-file@2.0.5:
     resolution: {integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==}
@@ -4365,7 +4365,7 @@ snapshots:
 
   fuzzysort@1.9.0: {}
 
-  genshin-db@5.2.13:
+  genshin-db@5.2.14:
     dependencies:
       fuzzysort: 1.9.0
       pako: 2.2.0

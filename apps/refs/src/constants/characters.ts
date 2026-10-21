@@ -12,7 +12,8 @@ export const characters: GenshinCharacter[] = [
                 scope: 'locator',
                 field: '被动天赋',
                 short: '区域特产',
-                original: '在小地图上显示周围的至冬区域特产的位置。\n在闲暇时练习舞蹈，或许还会触发其他的效果…',
+                original:
+                    '在小地图上显示周围的至冬区域特产的位置，在影域中亦能提供相同的佑助。\n在闲暇时练习舞蹈，或许还会触发其他的效果…',
             },
         ],
     },
@@ -27,7 +28,7 @@ export const characters: GenshinCharacter[] = [
                 scope: 'locator',
                 field: '被动天赋',
                 short: '区域特产',
-                original: '在小地图上显示周围的至冬区域特产的位置。',
+                original: '在小地图上显示周围的至冬区域特产的位置，在影域中亦能提供相同的佑助。',
             },
         ],
     },
@@ -2070,6 +2071,14 @@ export const characters: GenshinCharacter[] = [
                 original: '队伍中自己的角色滑翔消耗的体力降低20%。\n无法与效果完全相同的固有天赋叠加。',
             },
         ],
+    },
+    {
+        name: '旅行者 (冰元素)',
+        rarity: 5,
+        region: null,
+        weapon: '单手剑',
+        element: '冰',
+        abilities: [],
     },
     {
         name: '旅行者 (火元素)',

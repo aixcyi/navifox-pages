@@ -49,7 +49,6 @@ export const characters = [
     },
     {
         name: '旅行者 (冰元素)',
-        hidden: true, // TODO: 冰系主角还未实装
         rarity: 5,
         region: null,
         weapon: '单手剑',
@@ -787,21 +786,21 @@ export const characters = [
     },
     {
         name: '桑多涅',
-        region: '至冬', // TODO: 覆盖源数据的 null（genshin-db@5.2.13）
+        region: '至冬', // TODO: 覆盖源数据的 null（genshin-db@5.2.14）
         abilities: [
             { scope: 'others', short: '交委托送茶点', talent: 'passive4' }, //
         ],
     },
     {
         name: '阿罗夏',
-        region: '至冬', // TODO: 覆盖源数据的 null（genshin-db@5.2.13）
+        region: '至冬', // TODO: 覆盖源数据的 null（genshin-db@5.2.14）
         abilities: [
             { scope: 'locator', short: '区域特产', talent: 'passive4' }, //
         ],
     },
     {
         name: '奥黛塔',
-        region: '至冬', // TODO: 覆盖数据源提供的 null（genshin-db@5.2.13）
+        region: '至冬', // TODO: 覆盖数据源提供的 null（genshin-db@5.2.14）
         abilities: [
             { scope: 'locator', short: '区域特产', talent: 'passive4' }, //
         ],
