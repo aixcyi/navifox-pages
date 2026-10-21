@@ -206,8 +206,8 @@ settings:
 catalogs:
   default:
     '@catppuccin/vitepress':
-      specifier: ^0.1.2
-      version: 0.1.2
+      specifier: git+https://github.com/aixcyi/catppuccin-vitepress.git#v0.1.4-navifox.1
+      version: 0.1.4
     '@date-fns/utc':
       specifier: ^2.1.1
       version: 2.1.1
@@ -416,7 +416,7 @@ importers:
     dependencies:
       '@catppuccin/vitepress':
         specifier: 'catalog:'
-        version: 0.1.2(typescript@5.9.3)
+        version: https://codeload.github.com/aixcyi/catppuccin-vitepress/tar.gz/b261a496728b3103490c2447814a42737e187776(typescript@5.9.3)
       '@navifox/constants':
         specifier: workspace:*
         version: link:../../internal/constants
@@ -562,7 +562,7 @@ importers:
     dependencies:
       '@catppuccin/vitepress':
         specifier: 'catalog:'
-        version: 0.1.2(typescript@5.9.3)
+        version: https://codeload.github.com/aixcyi/catppuccin-vitepress/tar.gz/b261a496728b3103490c2447814a42737e187776(typescript@5.9.3)
       '@navifox/constants':
         specifier: workspace:*
         version: link:../../internal/constants
@@ -1017,10 +1017,11 @@ packages:
     resolution: {integrity: sha512-4zBIxpPzowiZpusoFkyGVwakdRJUyuH5PxQ/PrqghfdFWWasvnCdPfQXHrenDai+gyLARulZjZowCOj6fjT4pA==}
     engines: {node: '>=6.9.0'}
 
-  '@catppuccin/vitepress@0.1.2':
-    resolution: {integrity: sha512-dqhgo6U6GWbgh3McAgwemUC8Y2Aj48rRcQx/9iuPzBPAgo7NA3yi7ZcR0wolAENMmoOMAHBV+rz/5DfiGxtZLA==}
+  '@catppuccin/vitepress@https://codeload.github.com/aixcyi/catppuccin-vitepress/tar.gz/b261a496728b3103490c2447814a42737e187776':
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/aixcyi/catppuccin-vitepress/tar.gz/b261a496728b3103490c2447814a42737e187776}
+    version: 0.1.4
     peerDependencies:
-      typescript: ^5.0.0
+      typescript: ^5.0.0 || ^6.0.0 || ^7.0.0
 
   '@date-fns/utc@2.1.1':
     resolution: {integrity: sha512-SlJDfG6RPeEX8wEVv6ZB3kak4MmbtyiI2qX/5zuKdordbrhB/iaJ58GVMZgJ6P1sJaM1gMgENFYYeg1JWrCFrA==}
@@ -3239,7 +3240,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@catppuccin/vitepress@0.1.2(typescript@5.9.3)':
+  '@catppuccin/vitepress@https://codeload.github.com/aixcyi/catppuccin-vitepress/tar.gz/b261a496728b3103490c2447814a42737e187776(typescript@5.9.3)':
     dependencies:
       typescript: 5.9.3
 

@@ -44,10 +44,6 @@
  * -------------------------------------------------------------------------- */
 
 :root {
-    /* Catppuccin 主题没有重写 --vp-c-brand-soft，默认仍是 VitePress 的海蓝
-       indigo-soft，改为玛瑙红微染（同 --vp-badge-tip-bg 的 hsla 色相） */
-    --vp-c-brand-soft: hsla(355, 76%, 59%, 0.14);
-
     /* 天蓝色板：基准色取品牌渐变的天蓝端点 #41d1ff（明暗主题共用），其余档位按同一
        色相（HSL 194.5°）加深，因此整条色阶偏青，不会滑向海蓝（HSL 201° 的旧值）。
        浅色主题的正文色只能用加深档：该亮色在白底仅 1.78:1，且越亮对比度越低，
@@ -61,9 +57,6 @@
 }
 
 .dark {
-    --vp-c-brand-soft: hsla(355, 71%, 77%, 0.16);
-    --vp-button-brand-active-text: var(--ctp-macchiato-crust) !important;
-
     --vp-c-sky-1: var(--vp-c-sky-bright);
     --vp-c-sky-2: #66daff;
     --vp-c-sky-3: #14718f;
