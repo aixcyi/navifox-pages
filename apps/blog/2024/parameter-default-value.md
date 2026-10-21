@@ -18,7 +18,7 @@ excerpt:
 }
 </style>
 
-<hr style="margin-top: 48px"/>
+<hr style="margin-top: 48px" />
 
 对于已事先声明的参数——即不通过 `args` 或 `kwargs` 传递的参数，Python 无法检测到是否被省略，因为无法分辨入参来源于调用还是默认值。
 

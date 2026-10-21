@@ -9,7 +9,7 @@ excerpt:
 
 # 理解矩阵转置及矩阵转置算法
 
-<hr style="margin-top: 48px"/>
+<hr style="margin-top: 48px" />
 
 矩阵是二维数组，行宽和列宽均大于2的二维数组是矩阵（易语言中）。
 
