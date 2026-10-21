@@ -15,9 +15,9 @@
     "plugins": [
         "npm:@dprint/ruff@0.11.1", // Markdown 内嵌 Python
         "npm:@dprint/typescript@0.96.1", // Markdown 内嵌 TypeScript、JavaScript
-        "https://plugins.dprint.dev/g-plane/markup_fmt-v0.27.6.wasm", // SVG，XML，IML，Markdown 内嵌 Vue、HTML
-        "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm", // YAML，Markdown frontmatter
-        "https://plugins.dprint.dev/markdown-0.22.1.wasm", // Markdown
+        "npm:dprint-plugin-markup@0.27.6", // SVG，XML，IML，Markdown 内嵌 Vue、HTML
+        "npm:dprint-plugin-yaml@0.6.0", // YAML，Markdown frontmatter
+        "npm:@dprint/markdown@0.27.1", // Markdown
     ],
     // Markdown
     // - frontmatter 会委托给 Pretty YAML 格式化。
