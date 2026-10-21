@@ -13,7 +13,7 @@ excerpt:
 
 ## 题目
 
-<el-space wrap class="status-bar" style="width: 100%">
+<div class="status-bar">
     <a href="https://leetcode.cn/problems/valid-parentheses/" target="_blank">
         <img
             alt="力扣-20"
@@ -26,7 +26,7 @@ excerpt:
             src="https://img.shields.io/badge/LeetCode-20. Valid Parentheses-895200?logo=leetcode&logoColor=FFA116"
         />
     </a>
-</el-space>
+</div>
 
 给定一个只包括 `'('`，`')'`，`'{'`，`'}'`，`'['`，`']'` 的字符串 `s` ，判断字符串是否有效。
 

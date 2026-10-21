@@ -158,6 +158,22 @@ pre {
 }
 
 /**
+ * Component: Status Bar（文章顶部的徽章链接）
+ * -------------------------------------------------------------------------- */
+
+.vp-doc .status-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.vp-doc .status-bar img {
+    display: block;
+    margin: 0;
+}
+
+/**
  * Component: Columns / Col（文章内并排分栏容器）
  * -------------------------------------------------------------------------- */
 
