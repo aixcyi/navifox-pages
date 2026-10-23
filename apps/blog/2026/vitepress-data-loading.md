@@ -4,12 +4,12 @@ outline: deep
 createAt: 2026-08-21 02:17
 category: 开发
 tags:
-    - VitePress
-    - createContentLoader
-    - transformPageData
-    - gray-matter
+  - VitePress
+  - createContentLoader
+  - transformPageData
+  - gray-matter
 excerpt:
-    结合 VitePress 官方文档与 GitHub 源码，梳理页面数据钩子 `transformPageData()` 与 _构建期数据加载_ 两套数据加载机制。
+  结合 VitePress 官方文档与 GitHub 源码，梳理页面数据钩子 `transformPageData()` 与 _构建期数据加载_ 两套数据加载机制。
 ---
 
 # VitePress 数据加载机制备忘

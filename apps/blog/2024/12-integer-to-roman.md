@@ -4,9 +4,9 @@ title: LeetCode 12. 整数转罗马数字
 createAt: 2024-01-09 17:37
 category: 开发
 tags:
-    - LeetCode
+  - LeetCode
 excerpt:
-    给定一个整数，将其转为罗马数字。
+  给定一个整数，将其转为罗马数字。
 ---
 
 # LeetCode 12. 整数转罗马数字

@@ -12,6 +12,21 @@ export default defineConfig({
     sortPackageJson: {
         sortScripts: true,
     },
+    overrides: [
+        {
+            // 墙裂建议使用 2 空格缩进来避免出现：
+            // repos:
+            //     - repo: https://github.com/astral-sh/uv-pre-commit
+            //       rev: 0.12.24
+            //       hooks:
+            //           - id: uv-export
+            //             args: ['--output-file', 'requirements.txt', '--quiet', '--no-hashes']
+            files: ['**/*.yaml', '**/*.yml'],
+            options: {
+                tabWidth: 2,
+            },
+        },
+    ],
     ignorePatterns: [
         // *.code-workspace 已经原生支持，无须关联。
         // pnpm-lock.yaml 已在内部排除。

@@ -4,12 +4,12 @@ title: Python 字典中，键的顺序
 createAt: 2023-12-21 10:02
 category: 开发
 tags:
-    - 测试
-    - 兼容
-    - Python3
-    - 类型系统
+  - 测试
+  - 兼容
+  - Python3
+  - 类型系统
 excerpt:
-    '`dict` 里的键原本是无序排列的，后来改成有序的了。'
+  '`dict` 里的键原本是无序排列的，后来改成有序的了。'
 ---
 
 # Python 字典中，键的顺序

@@ -3,10 +3,10 @@ title: NOIP 380. 校门外的树
 createAt: 2020-03-12 17:24
 category: 开发
 tags:
-    - NOIP
-    - 蓝桥杯
+  - NOIP
+  - 蓝桥杯
 excerpt:
-    NOIP 2005 普及组第二题，蓝桥杯 ALGO-29
+  NOIP 2005 普及组第二题，蓝桥杯 ALGO-29
 ---
 
 # NOIP 380. 校门外的树

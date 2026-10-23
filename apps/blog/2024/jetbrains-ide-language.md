@@ -3,11 +3,11 @@ title: 设置 JetBrains IDE 的语言
 createAt: 2024-12-30 00:55
 category: 技术
 tags:
-    - i18n
-    - JetBrains IDE
-    - 配置
+  - i18n
+  - JetBrains IDE
+  - 配置
 excerpt:
-    帮助新手修改包括 PyCharm、IDEA、WebStorm、GoLand、PhpStorm 等集成开发环境（IDE）的语言。
+  帮助新手修改包括 PyCharm、IDEA、WebStorm、GoLand、PhpStorm 等集成开发环境（IDE）的语言。
 ---
 
 # 设置 JetBrains IDE 的语言

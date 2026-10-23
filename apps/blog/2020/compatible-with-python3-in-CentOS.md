@@ -3,9 +3,9 @@ title: 宝塔面板与 Python 3 的恩怨情仇
 createAt: 2020-03-02 22:06
 category: 技术
 tags:
-    - 运维
-    - CentOS
-    - Python3
+  - 运维
+  - CentOS
+  - Python3
 excerpt:
 ---
 

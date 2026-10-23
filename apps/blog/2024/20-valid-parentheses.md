@@ -4,9 +4,9 @@ title: LeetCode 20. 有效的括号
 createAt: 2024-01-10 00:04
 category: 开发
 tags:
-    - LeetCode
+  - LeetCode
 excerpt:
-    判断给定字符串内的括号是否正确匹配。
+  判断给定字符串内的括号是否正确匹配。
 ---
 
 # LeetCode 20. 有效的括号

@@ -1,6 +1,7 @@
 {
     // dprint 是本项目的辅格式化器。
     // https://dprint.dev
+    // https://dprint.dev/config/
     "$schema": "https://dprint.dev/schemas/v0.json",
     "lineWidth": 120,
     "indentWidth": 4,
@@ -12,6 +13,7 @@
         "**/*.xml",
     ],
     // 数组顺序会决定插件优先级。
+    // https://dprint.dev/plugins/
     "plugins": [
         "npm:@dprint/ruff@0.11.1", // Markdown 内嵌 Python
         "npm:@dprint/typescript@0.96.1", // Markdown 内嵌 TypeScript、JavaScript
@@ -54,6 +56,14 @@
     // - https://dprint.dev/plugins/pretty_yaml/
     // - https://dprint.dev/plugins/pretty_yaml/config/
     "yaml": {
+        // 墙裂建议使用 2 空格缩进来避免出现：
+        // repos:
+        //     - repo: https://github.com/astral-sh/uv-pre-commit
+        //       rev: 0.12.24
+        //       hooks:
+        //           - id: uv-export
+        //             args: ['--output-file', 'requirements.txt', '--quiet', '--no-hashes']
+        "indentWidth": 2,
         "quotes": "preferSingle",
     },
 }
