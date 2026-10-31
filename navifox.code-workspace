@@ -1,6 +1,5 @@
 {
     "settings": {
-        // 编辑器设置
         "editor.defaultFormatter": "oxc.oxc-vscode",
         // 代码类文件
         "html.format.indentInnerHtml": false,
@@ -42,8 +41,6 @@
         { "name": "@navifox/types", "path": "./internal/types" },
         { "name": "@navifox/ui", "path": "./internal/ui" },
         { "name": "@navifox/utils", "path": "./internal/utils" },
-        // 其它
-        { "name": "根目录", "path": "." },
     ],
     "extensions": {
         "recommendations": [
