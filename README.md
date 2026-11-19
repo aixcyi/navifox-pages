@@ -235,17 +235,14 @@ exit code 即可，非零的值表示需要执行修复。
 
 ### 格式化
 
-使用 `pnpm run format` 对项目所有代码执行格式化。
+使用 `pnpm run format` 对项目所有文件执行格式化。
 
-| 格式化器                                                                               | 覆盖类型                                                                                                                                                  | 备注                           |
-| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
-| [oxfmt](https://oxc.rs/docs/guide/usage/formatter/cli.html#available-positional-items) | HTML<br />CSS<br />JavaScript，TypeScript<br />Vue<br />JSON，JSONC（含`*.code-workspace`）<br />Markdown（不含代码块及 frontmatter）<br />YAML<br />TOML | 主格式化器。                   |
-| [dprint](https://dprint.dev)                                                           | Markdown 代码块及 frontmatter<br />XML（含 SVG 及 `*.iml`）                                                                                               | 辅格式化器。                   |
-|                                                                                        | `pnpm-lock.yaml`                                                                                                                                          | 锁文件由各自的生产者维护格式。 |
-|                                                                                        | `.nvmrc`<br />`.gitattributes`<br />`**/.gitignore`                                                                                                       | 配置文件不作格式化要求。       |
-|                                                                                        | `**/*.gif`<br />`**/*.ico`<br />`**/*.jpg`<br />`**/*.png`<br />`**/*.ttf`<br />`**/*.webp`<br />`**/*.woff2`                                             | 二进制文件不应被格式化。       |
+- [oxfmt](https://oxc.rs/docs/guide/usage/formatter/cli.html#available-positional-items) 负责代码文件及 `package.json` 的格式化。
+- [dprint](https://dprint.dev) 负责配置类文件及 Markdown 文档的格式化。
+- `pnpm-lock.yaml` 由 pnpm 自己维护。
+- 没有扩展名的文件（如 `.nvmrc`、`.gitattributes`）及二进制文件不会被格式化。
 
-如果要格式化部分文件，可以指定 oxfmt 的参数，例如 `pnpm run format apps/www` 可以格式化 `./apps/www/` 下的所有文件。
+如果要格式化部分文件，可以直接使用 oxfmt，例如 `pnpm exec oxfmt apps/www` 可以格式化 `./apps/www/` 下的所有文件。
 
 使用 `pnpm run format:check` 可以只检查格式而不修改文件。
 

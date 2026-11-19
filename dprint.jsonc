@@ -1,5 +1,5 @@
 {
-    // dprint 是本项目的辅格式化器。
+    // dprint 负责配置类文件（除了 package.json）及 Markdown 文档的格式化。
     // https://dprint.dev
     // https://dprint.dev/config/
     "$schema": "https://dprint.dev/schemas/v0.json",
@@ -7,26 +7,47 @@
     "indentWidth": 4,
     "newLineKind": "lf",
     "includes": [
+        "**/*.code-workspace",
         "**/*.iml", // JetBrains IDE 的 XML 格式配置。oxfmt 不支持 XML。
+        "**/*.json",
+        "**/*.jsonc",
         "**/*.md",
         "**/*.svg", // 受 XML 语法约束。oxfmt 只能关联到更宽松的 HTML 而不能关联到严格的 XML。
+        "**/*.toml",
         "**/*.xml",
+        "**/*.yaml",
+        "**/*.yml",
+    ],
+    "excludes": [
+        "**/package.json", // 仍由 oxfmt 负责，以保留 sortPackageJson 的键与 scripts 排序。
+        "**/pnpm-lock.yaml", // 锁文件由 pnpm 自己维护。
     ],
     // 数组顺序会决定插件优先级。
     // https://dprint.dev/plugins/
     "plugins": [
+        "npm:@dprint/json@0.25.2",
+        "npm:@dprint/toml@0.10.0", // TOML
         "npm:@dprint/ruff@0.11.1", // Markdown 内嵌 Python
         "npm:@dprint/typescript@0.96.1", // Markdown 内嵌 TypeScript、JavaScript
         "npm:dprint-plugin-markup@0.27.6", // SVG，XML，IML，Markdown 内嵌 Vue、HTML
-        "npm:dprint-plugin-yaml@0.6.0", // YAML，Markdown frontmatter
+        "npm:dprint-plugin-yaml@0.6.0", // YAML，Markdown Front Matter
         "npm:@dprint/markdown@0.27.1", // Markdown
     ],
+    // JSON/JSONC
+    // - https://dprint.dev/plugins/json/
+    // - https://dprint.dev/plugins/json/config/
+    "json": {
+        "associations": ["**/*.code-workspace"],
+        "trailingCommas": "jsonc",
+        "jsonTrailingCommaFiles": ["*.code-workspace"],
+    },
     // Markdown
-    // - frontmatter 会委托给 Pretty YAML 格式化。
+    // - Front Matter 会委托给 Pretty YAML 格式化。
     // - https://dprint.dev/plugins/markdown/
     // - https://dprint.dev/plugins/markdown/config/
     "markdown": {
         "textWrap": "maintain", // 不重排段落文本
+        "table.cellPadding": "space", // 仅用两个空格填充两侧，不强制填充到固定长度
     },
     // Lax Markup
     // - 也会处理 Markdown 内的 Vue、HTML 等代码。
@@ -52,7 +73,6 @@
         "quoteStyle": "preferSingle",
     },
     // Pretty YAML
-    // - 仅处理 Markdown 等文件内部的 YAML 代码片段，单独的 YAML 文件仍由 oxfmt 处理。
     // - https://dprint.dev/plugins/pretty_yaml/
     // - https://dprint.dev/plugins/pretty_yaml/config/
     "yaml": {

@@ -18,7 +18,10 @@
             "https://dprint.dev/": true,
         },
         "[yaml]": {
-            "editor.defaultFormatter": "oxc.oxc-vscode",
+            "editor.defaultFormatter": "dprint.dprint",
+        },
+        "[toml]": {
+            "editor.defaultFormatter": "dprint.dprint",
         },
         // 文档类文件
         "[markdown]": {
