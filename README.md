@@ -2,13 +2,13 @@
 
 本项目是 Navifox 生态页面仓库，一个基于 pnpm Workspace 的 Monorepo，包含多个子项目。
 
-|                  项目                  | 描述                                             |
-| :------------------------------------: | ------------------------------------------------ |
-|  [路狐领航](https://www.navifox.net)   | Navifox 主页。                                   |
-|  [羽音树洞](https://blog.navifox.net)  | Navifox 博客。静谧星夜下不绝如缕的羽音。         |
-| [文档月饼盒](https://docs.navifox.net) | 收纳展示散落在各个项目仓库的文档。               |
-|  [蓝溪拾遗](https://hei.navifox.net)   | 收录罗小黑世界中的原著设定与以此架构的有趣脑洞。 |
-|    [星笺](https://refs.navifox.net)    | 狐狸们用小爪子敲出的一页纸快速参考。             |
+| 项目 | 描述 |
+| :-: | - |
+| [路狐领航](https://www.navifox.net) | Navifox 主页。 |
+| [羽音树洞](https://blog.navifox.net) | Navifox 博客。静谧星夜下不绝如缕的羽音。 |
+| [文档月饼盒](https://docs.navifox.net) | 收纳展示散落在各个项目仓库的文档。 |
+| [蓝溪拾遗](https://hei.navifox.net) | 收录罗小黑世界中的原著设定与以此架构的有趣脑洞。 |
+| [星笺](https://refs.navifox.net) | 狐狸们用小爪子敲出的一页纸快速参考。 |
 
 ## 开始
 
@@ -56,20 +56,20 @@
 
 ### 工作区结构
 
-| 路径（按字母顺序排序）  | 包名               | 用途                                                        |
-| ----------------------- | ------------------ | ----------------------------------------------------------- |
-| `./apps/blog/`          | @navifox/blog      | [羽音树洞](https://blog.navifox.net)，基于 VitePress 构建。 |
-| `./apps/docs/`          | @navifox/docs      | [文档月饼盒](https://docs.navifox.net)。                    |
-| `./apps/hei/`           | @navifox/hei       | [蓝溪拾遗](https://hei.navifox.net)，基于 VitePress 构建。  |
-| `./apps/refs/`          | @navifox/refs      | [星笺](https://refs.navifox.net)。                          |
-| `./apps/www/`           | @navifox/www       | [路狐领航](https://www.navifox.net)。                       |
-| `./internal/constants/` | @navifox/constants | 存放全局常量。                                              |
-| `./internal/styles/`    | @navifox/styles    | 存放全局样式及字体。                                        |
-| `./internal/tsconfig/`  | @navifox/tsconfig  | 存放共享 `tsconfig` 配置。                                  |
-| `./internal/types/`     | @navifox/types     | 存放全局类型定义。                                          |
-| `./internal/ui/`        | @navifox/ui        | 存放共享 UI。                                               |
-| `./internal/utils/`     | @navifox/utils     | 存放共享工具。                                              |
-| `./packages/vitepress/` | @navifox/vitepress | 存放 VitePress 工具（可发布到 npm）。                       |
+| 路径（按字母顺序排序） | 包名 | 用途 |
+| - | - | - |
+| `./apps/blog/` | @navifox/blog | [羽音树洞](https://blog.navifox.net)，基于 VitePress 构建。 |
+| `./apps/docs/` | @navifox/docs | [文档月饼盒](https://docs.navifox.net)。 |
+| `./apps/hei/` | @navifox/hei | [蓝溪拾遗](https://hei.navifox.net)，基于 VitePress 构建。 |
+| `./apps/refs/` | @navifox/refs | [星笺](https://refs.navifox.net)。 |
+| `./apps/www/` | @navifox/www | [路狐领航](https://www.navifox.net)。 |
+| `./internal/constants/` | @navifox/constants | 存放全局常量。 |
+| `./internal/styles/` | @navifox/styles | 存放全局样式及字体。 |
+| `./internal/tsconfig/` | @navifox/tsconfig | 存放共享 `tsconfig` 配置。 |
+| `./internal/types/` | @navifox/types | 存放全局类型定义。 |
+| `./internal/ui/` | @navifox/ui | 存放共享 UI。 |
+| `./internal/utils/` | @navifox/utils | 存放共享工具。 |
+| `./packages/vitepress/` | @navifox/vitepress | 存放 VitePress 工具（可发布到 npm）。 |
 
 ## 约定
 
@@ -213,10 +213,10 @@ exit code 即可，非零的值表示需要执行修复。
 > - `minor` 表示可以兼容现有功能的小版本；
 > - `major` 表示不兼容现有功能的大版本或重大更新；
 
-| 命令                   | major 级别 | minor 级别 | patch 级别 |
-| ---------------------- | :--------: | :--------: | :--------: |
-| `pnpm run update`      |            |   会检查   |   会检查   |
-| `pnpm run update:full` |   会检查   |   会检查   |   会检查   |
+| 命令 | major 级别 | minor 级别 | patch 级别 |
+| - | :-: | :-: | :-: |
+| `pnpm run update` | | 会检查 | 会检查 |
+| `pnpm run update:full` | 会检查 | 会检查 | 会检查 |
 
 ### 更新依赖版本
 
@@ -227,11 +227,11 @@ exit code 即可，非零的值表示需要执行修复。
 > patch/minor 级别都是“无害”的；它们有可能不会遵守
 > [SemVer](https://semver.org/lang/zh-CN/) 的约定。
 
-| 命令                     | major 级别 | minor 级别 | patch 级别 |
-| ------------------------ | :--------: | :--------: | :--------: |
-| `pnpm run upgrade:patch` |            |            | 会触发更新 |
-| `pnpm run upgrade:minor` |            | 会触发更新 | 会触发更新 |
-| 不提供                   | 会触发更新 | 会触发更新 | 会触发更新 |
+| 命令 | major 级别 | minor 级别 | patch 级别 |
+| - | :-: | :-: | :-: |
+| `pnpm run upgrade:patch` | | | 会触发更新 |
+| `pnpm run upgrade:minor` | | 会触发更新 | 会触发更新 |
+| 不提供 | 会触发更新 | 会触发更新 | 会触发更新 |
 
 ### 格式化
 
