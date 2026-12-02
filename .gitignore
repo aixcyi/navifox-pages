@@ -2,10 +2,11 @@
 # - 一切的基石，通行于所有领域，可以适配所有场景。尾大无须多盐。
 # - 要求显式声明当前目录下的隐藏目录，因为绝大部分都无须跟踪；不扩大到文件是因为大多数都有版本管理的价值。
 # - 要求显式声明当前目录下下划线开头的目录，因为绝大部分都无须跟踪。
-# - 基础规则 v26b.0
+# - 基础忽略规则 v26c.1
 /.*/
 /_*/
 !/.github/
+!/.vitepress/
 **/.cache/
 **/.venv/
 **/.*[-_]cache/
@@ -17,6 +18,7 @@
 **/Thumbs.db
 **/desktop.ini
 **/*~
+**/*.local
 **/*.log
 **/*.py[cod]
 **/*.suo
@@ -35,11 +37,10 @@
 
 # 手工编辑：环境配置、IDE配置、AI配置……
 /AGENTS.md
+/CLAUDE.md
 /*.code-workspace
 /*.iml
 !/navifox.code-workspace
-**/.env.local
-**/.env.*.local
 
 # 其它规则
 /zoo.*/
