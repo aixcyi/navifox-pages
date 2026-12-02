@@ -17,7 +17,7 @@ outline: deep
 6. 修改需要的位置，或添加必要的文件。
 7. 在仓库根目录下运行 `pnpm run dev:hei`然后到浏览器访问 `http://localhost:5173` 即可预览《蓝溪拾遗》。
 8. 重复前两步，直到认为修改完毕。
-9. 在仓库根目录下运行 `pnpm run format` 格式化代码。
+9. 在仓库根目录下运行 `pnpm run fmt` 格式化代码。
 10. 在仓库根目录下运行 `pnpm run build:hei` 确认构建无误。
 11. 提交修改，然后推送分支到你的仓库。
 12. 前往 GitHub 创建[推送请求](https://github.com/aixcyi/navifox-pages/pulls)（Pull Request）。

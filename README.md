@@ -18,7 +18,7 @@
 1. 切换到 pnpm 11 版本；只安装了 npm 的话可以通过 `corepack enable pnpm` 来安装 pnpm。
 2. 在项目根目录下使用 `pnpm install` 安装所有依赖。
 3. 参见下文[工作流](#工作流)一节运行本地开发服务，例如 `pnpm run dev:docs`。
-4. Visual Studio Code 用户复制 `./navifox.code-workspace` 到喜欢的位置，再打开新复制的这个工作区。
+4. Visual Studio Code 用户可以把 `./navifox.code-workspace` 复制为同一目录下的其它名称（例如 `navifox-pages.code-workspace`），再打开新复制的这个工作区，以免修改原文件干扰 Git 变更。
 
 ## 技术栈
 
@@ -45,12 +45,14 @@
 
 - `navifox-pages/`，项目本体（仓库整体），俗称"**大仓**"。
   - `apps/`，存放负责具体业务的子项目。
-  - `packages/`，存放可公开的共享子包（目前为空，作为占位目录）。
+  - `packages/`，存放可公开的共享子包。
   - `internal/`，存放内部共享子包。
   - `scripts/`，存放仓库级别的脚本。
-  - `.gitignore`，用于忽略 IDE 配置、环境变量、node_modules、构建产物以及脚本文件。
+  - `.dprint.jsonc`，dprint 的[配置](https://dprint.dev/config/)。
+  - `.gitignore`，用于忽略 IDE 与 AI 配置、node_modules、构建产物、缓存以及临时文件。
   - `.nvmrc`，存放协作时统一采用的 Node.js 版本号。
-  - `.oxfmtrc.json`，oxfmt 的[配置](https://oxc.rs/docs/guide/usage/formatter/config-file-reference.html)。
+  - `.oxfmtrc.jsonc`，oxfmt 的[配置](https://oxc.rs/docs/guide/usage/formatter/config-file-reference.html)。
+  - `.oxlintrc.jsonc`，oxlint 的[配置](https://oxc.rs/docs/guide/usage/linter/config-file-reference.html)。
   - `.syncpackrc.json`，SyncPack 的[配置](https://syncpack.dev/config/syncpackrc/)。
   - `navifox.code-workspace`，Visual Studio Code 工作区配置文件（只读），可以直观呈现项目结构。
 
@@ -109,7 +111,7 @@ pnpm run build:refs
 pnpm run build:www
 ```
 
-构建之后会调用系统 zip 命令压缩打包到 `./apps/*/dist.zip` 以便部署，Windows 系统没有自带这个命令，用户可以选择自行安装，亦或者交给 Node.js 进行压缩打包（实际体验其实并不慢）。
+构建之后会通过 [bestzip](https://www.npmjs.com/package/bestzip) 把 `./apps/*/dist/` 下的文件压缩为 `./apps/*/dist.zip` 以便部署，无需系统自带 zip 命令，各操作系统的行为一致。
 
 如果要一次性构建所有（能构建的）子项目，并打包，那么执行：
 
@@ -235,16 +237,16 @@ exit code 即可，非零的值表示需要执行修复。
 
 ### 格式化
 
-使用 `pnpm run format` 对项目所有文件执行格式化。
+使用 `pnpm run fmt` 对项目所有文件执行格式化。
 
 - [oxfmt](https://oxc.rs/docs/guide/usage/formatter/cli.html#available-positional-items) 负责代码文件及 `package.json` 的格式化。
 - [dprint](https://dprint.dev) 负责配置类文件及 Markdown 文档的格式化。
 - `pnpm-lock.yaml` 由 pnpm 自己维护。
 - 没有扩展名的文件（如 `.nvmrc`、`.gitattributes`）及二进制文件不会被格式化。
 
-如果要格式化部分文件，可以直接使用 oxfmt，例如 `pnpm exec oxfmt apps/www` 可以格式化 `./apps/www/` 下的所有文件。
+如果要格式化部分文件，可以直接使用 oxfmt，例如 `pnpm exec oxfmt apps/www` 可以格式化 `./apps/www/` 下由 oxfmt 负责的文件。
 
-使用 `pnpm run format:check` 可以只检查格式而不修改文件。
+使用 `pnpm run fmt:check` 可以只检查格式而不修改文件。
 
 SyncPack 也有格式化 `package.json` 的能力，不过还是统一用 oxfmt 比较好。
 
@@ -256,4 +258,4 @@ SyncPack 也有格式化 `package.json` 的能力，不过还是统一用 oxfmt 
 
 ### 类型检查
 
-使用 `pnpm run typecheck` 对所有子项目（包括 VitePress 项目 `hei` 与 `blog`）执行 TypeScript 类型检查（`vue-tsc --noEmit --skipLibCheck`）。
+使用 `pnpm run typecheck` 对所有定义了 `typecheck` 脚本的子项目（包括 VitePress 项目 `hei` 与 `blog`）执行 TypeScript 类型检查：Vue 项目使用 `vue-tsc`，纯 TypeScript 子包使用 `tsc`。
