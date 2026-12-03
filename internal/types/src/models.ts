@@ -1,21 +1,37 @@
+export type FriendType = 'partner' | 'feed' | 'pixel';
+
 /**
- * 链接（基类）。
+ * 链接字段组。
  */
-export interface Hyperlink {
-    /** 展示文字。 */
+interface LinkFields {
+    /**
+     * 展示文字。
+     *
+     * - 指向站点时，一般是站点名称。
+     */
     text?: string;
 
     /**
      * 链接地址。
      *
      * - 可以是以 `https://`、`http://` 等开头的绝对地址，也可以是以 `/` 开头的相对路径。
+     * - 指向站点时，即站点链接。
      */
     link?: string;
+}
 
-    /** 图标编号（尤指各类图标库用于标识定位的字符串）。 */
+/**
+ * 图标字段组。
+ */
+interface IconFields {
+    /**
+     * 图标编号（尤指各类图标库用于标识定位的字符串）。
+     */
     logo?: string;
 
-    /** 图标链接（`https://` 或 `/` 开头的 URI 地址）。 */
+    /**
+     * 图标链接（`https://` 或 `/` 开头的 URI 地址）。
+     */
     icon?: string;
 
     /**
@@ -24,7 +40,12 @@ export interface Hyperlink {
      * 类型（专指 {@link icon} 字段）。
      */
     mime?: string;
+}
 
+/**
+ * 跳转字段组。
+ */
+interface GotoFields {
     /**
      * 锚点标识符。
      *
@@ -37,57 +58,9 @@ export interface Hyperlink {
 }
 
 /**
- * 徽章。
- *
- * {@link Hyperlink} 变种，必须指定 {@link logo} 字段。
+ * 站点字段组。
  */
-export interface Badge extends Hyperlink {
-    text?: string;
-
-    /**
-     * 点击徽章后跳转的链接。
-     *
-     * - 可以是以 `https://`、`http://` 等开头的绝对地址，也可以是以 `/` 开头的相对路径。
-     */
-    link?: string;
-
-    logo: string;
-    icon?: undefined;
-    mime?: undefined;
-
-    anchor?: string;
-}
-
-/**
- * 文字链接。
- *
- * {@link Hyperlink} 变种，必须指定 {@link text} 和 {@link link} 字段。
- */
-export interface TextLink extends Hyperlink {
-    text: string;
-    link: string;
-    logo?: string;
-    icon?: string;
-    mime?: string;
-    anchor?: string;
-}
-
-/**
- * 站点。
- *
- * 面向站点信息设计的 {@link TextLink} 变种。
- */
-export interface Website extends TextLink {
-    /** 站点名称。 */
-    text: string;
-
-    /**
-     * 站点链接。
-     *
-     * - 可以是以 `https://`、`http://` 等开头的绝对地址，也可以是以 `/` 开头的相对路径。
-     */
-    link: string;
-
+interface SiteFields {
     /**
      * 站内链接。
      *
@@ -96,15 +69,25 @@ export interface Website extends TextLink {
      */
     path?: string;
 
-    logo?: string;
-    icon?: string;
-    mime?: string;
-    anchor?: string;
+    /**
+     * 站点关键词。
+     */
+    tags?: string[];
+
+    /**
+     * 展示方的备注。
+     */
+    note?: string;
+
+    /**
+     * 站点作者。
+     */
+    author?: string;
 
     /**
      * 标语。
      *
-     * - 简洁有力、代表品牌理念的宣传口号.
+     * - 简洁有力、代表品牌理念的宣传口号。
      * - 一般不以句号结尾。
      * - 一般是一两句话，且不会换行。
      */
@@ -126,7 +109,7 @@ export interface Website extends TextLink {
      * - 字段值只允许是 Markdown，不得直接书写 HTML。
      * - 需要渲染为 HTML 时，由 `@navifox/utils` 的 `website.description` 统一编译。
      */
-    descriptionRich?: string;
+    descriptionMark?: string;
 
     /**
      * 站点描述（HTML）。
@@ -150,47 +133,17 @@ export interface Website extends TextLink {
 
     /** 管理后台。 */
     adminUrl?: string;
-
-    /** 站点作者。 */
-    author?: string;
-
-    /** 站点关键词。 */
-    tags?: string[];
-
-    /** 展示方的备注。 */
-    note?: string;
 }
 
-export type FriendType = 'partner' | 'feed' | 'pixel';
-
 /**
- * 友链。
- *
- * - 面向友链业务设计的 {@link Website} 变种。
- * - 一般情况下友链都会有“站点名称” {@link text} 字段；如果确实没有，用“站点拥有者” {@link author} 字段的值填充，而后者保持为 `undefined` 。
+ * 友邻字段组。
  */
-export interface Friend extends Website {
-    text: string;
-    link: string;
-    path?: undefined;
-    logo?: string;
-    icon?: string;
-    mime?: string;
-    anchor?: string;
-    slogan?: string;
-    descriptionPure?: string;
-    descriptionRich?: string;
-    descriptionHtml?: string;
-    documentationUrl?: string;
-    repositoryUrl?: string;
-    settingsUrl?: string;
-    loginUrl?: string;
-    adminUrl?: string;
-    author?: string;
-    tags?: string[];
-    note?: string;
-
-    /** 副标题。辅助 {@link text} 显示的文本。 */
+interface FursFields {
+    /**
+     * 副标题。
+     *
+     * 辅助 {@link text} 显示的文本。
+     */
     deck?: string;
 
     /**
@@ -251,6 +204,101 @@ export interface Friend extends Website {
      * - 构造时注意 `Date` 的月份从 `0` 开始。
      */
     meet?: Date;
+}
+
+// oxfmt-ignore
+/**
+ * 链接（所有字段均可选）。
+ *
+ * 只描述“可能存在一条链接”，不保证任何字段存在；
+ * 需要确定的链接信息时使用 {@link TextLink}。
+ */
+export interface Hyperlink
+         extends Pick<LinkFields, 'text' | 'link'>,
+                 Pick<IconFields, 'logo' | 'icon' | 'mime'>,
+                 Pick<GotoFields, 'anchor'> {
+}
+
+// oxfmt-ignore
+/**
+ * 文字链接。
+ *
+ * 必须指定 {@link text} 和 {@link link} 字段。
+ */
+export interface TextLink
+         extends Required<Pick<LinkFields, 'text' | 'link'>>,
+                 Pick<IconFields, 'logo' | 'icon' | 'mime'>,
+                 Pick<GotoFields, 'anchor'> {
+}
+
+// oxfmt-ignore
+/**
+ * 徽章。
+ *
+ * 必须指定 {@link logo} 字段，{@link text}、{@link link} 均可选。
+ */
+export interface Badge
+         extends Pick<LinkFields, 'text' | 'link'>,
+                 Pick<GotoFields, 'anchor'> {
+    /**
+     * 图标编号（尤指各类图标库用于标识定位的字符串）。
+     */
+    logo: string;
+
+    /** 徽章不直接使用图标链接，故禁用该字段。 */
+    icon?: undefined;
+
+    /** 徽章不直接使用图标链接，故禁用该字段。 */
+    mime?: undefined;
+}
+
+// oxfmt-ignore
+/**
+ * 站点。
+ *
+ * 必须指定站点名称 {@link text} 与站点链接 {@link link}。
+ */
+export interface Website
+         extends Required<Pick<LinkFields, 'text' | 'link'>>,
+                 Pick<IconFields, 'logo' | 'icon' | 'mime'>,
+                 Pick<GotoFields, 'anchor'>,
+                 Pick<SiteFields,
+                     | 'path' | 'tags' | 'note'
+                     | 'author' | 'slogan'
+                     | 'descriptionPure' | 'descriptionMark' | 'descriptionHtml'
+                     | 'documentationUrl' | 'repositoryUrl' | 'settingsUrl' | 'loginUrl' | 'adminUrl'
+                 > {
+}
+
+// oxfmt-ignore
+/**
+ * 友链。
+ *
+ * - 面向友链业务设计，与 {@link Website} 共享站点字段，另加 {@link FursFields} 中的友邻字段。
+ * - 一般情况下友链都会有“站点名称” {@link text} 字段；如果确实没有，用“站点拥有者” {@link author} 字段的值填充，而后者保持为 `undefined` 。
+ */
+export interface Friend
+         extends Required<Pick<LinkFields, 'text' | 'link'>>,
+                 Pick<IconFields, 'logo' | 'icon' | 'mime'>,
+                 Pick<GotoFields, 'anchor'>,
+                 Pick<SiteFields,
+                     | 'tags' | 'note'
+                     | 'author' | 'slogan'
+                     | 'descriptionPure' | 'descriptionMark' | 'descriptionHtml'
+                     | 'documentationUrl' | 'repositoryUrl' | 'settingsUrl' | 'loginUrl' | 'adminUrl'
+                 >,
+                 Required<Pick<FursFields, 'type'>>,
+                 Pick<FursFields,
+                     | 'deck'
+                     | 'avatar' | 'avatar256' | 'avatar512' | 'avatarShape'
+                     | 'disabled' | 'titles' | 'status' | 'social' | 'meet'
+                 > {
+    /**
+     * 站内链接。
+     *
+     * - 友链的地址只存于 {@link link}，因此禁用该字段。
+     */
+    path?: undefined;
 }
 
 /**

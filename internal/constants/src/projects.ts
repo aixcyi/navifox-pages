@@ -12,7 +12,7 @@ export const projectZeraora: Website = {
 export const projectDunderAll: Website = {
     text: 'Python Dunder All',
     link: 'https://plugins.jetbrains.com/plugin/24821-hootool--python-dunder-all',
-    descriptionRich:
+    descriptionMark:
         '一个 PyCharm 插件，提供 `__all__` 的生成与格式化能力，包括列表顺序的调整、引号风格的切换、换行方式的转换等。',
     documentationUrl: '',
     repositoryUrl: 'https://github.com/aixcyi/intellij-dunder-all',

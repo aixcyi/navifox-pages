@@ -10,7 +10,7 @@ export const website = {
      * 计算 {@link Website} 的站点描述。
      *
      * 优先级依次为 {@link Website.descriptionHtml}、编译为 HTML 的
-     * {@link Website.descriptionRich}、{@link Website.descriptionPure}，
+     * {@link Website.descriptionMark}、{@link Website.descriptionPure}，
      * 三者皆缺省时返回 {@link fallback}。
      *
      * - 返回值的形态不固定：只有 {@link Website.descriptionPure} 时是不含标记语言的纯文本，
@@ -20,7 +20,7 @@ export const website = {
      */
     description(site: Website, fallback?: string): string | undefined {
         if (site.descriptionHtml) return site.descriptionHtml;
-        if (site.descriptionRich) return markit(site.descriptionRich);
+        if (site.descriptionMark) return markit(site.descriptionMark);
         return site.descriptionPure || fallback;
     },
 
