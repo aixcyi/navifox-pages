@@ -17,7 +17,6 @@
     },
     "dependencies": {},
     "devDependencies": {
-        "@navifox/tsconfig": "workspace:*",
         "@types/node": "catalog:",
         "typescript": "catalog:",
         "vue": "catalog:"

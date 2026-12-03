@@ -37,7 +37,6 @@
         "@iconify-json/uis": "catalog:",
         "@iconify-json/vscode-icons": "catalog:",
         "@iconify/vue": "catalog:",
-        "@navifox/tsconfig": "workspace:*",
         "@tailwindcss/postcss": "catalog:",
         "@types/node": "catalog:",
         "@vitejs/plugin-vue": "catalog:",

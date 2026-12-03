@@ -19,7 +19,6 @@
         "vue": "catalog:"
     },
     "devDependencies": {
-        "@navifox/tsconfig": "workspace:*",
         "@types/markdown-it": "catalog:",
         "@types/node": "catalog:",
         "bestzip": "catalog:",

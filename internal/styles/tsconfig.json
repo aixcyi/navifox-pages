@@ -1,6 +1,32 @@
 {
     "$schema": "https://json.schemastore.org/tsconfig",
-    "extends": "@navifox/tsconfig/web.json",
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleDetection": "force",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+
+        "strict": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitOverride": true,
+        "noUncheckedIndexedAccess": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+
+        "isolatedModules": true,
+        "verbatimModuleSyntax": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": true,
+
+        "noEmit": true,
+        "experimentalDecorators": true,
+
+        "lib": ["ESNext", "DOM", "DOM.Iterable"],
+        // 只需要 `*.css` 的模块声明。
+        "types": ["vite/client"]
+    },
     "include": ["src"],
     "exclude": ["node_modules"]
 }

@@ -1,12 +1,39 @@
 {
     "$schema": "https://json.schemastore.org/tsconfig",
-    "extends": "@navifox/tsconfig/web.json",
-    "include": ["**/*.md", "**/*.ts", "**/*.vue", ".vitepress/**/*.ts", ".vitepress/**/*.vue"],
-    "exclude": ["node_modules", "dist", "cache"],
     "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleDetection": "force",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+
+        "strict": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitOverride": true,
+        "noUncheckedIndexedAccess": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+
+        "isolatedModules": true,
+        "verbatimModuleSyntax": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": true,
+
+        "noEmit": true,
+        "experimentalDecorators": true,
+
+        "jsx": "preserve",
+        "jsxImportSource": "vue",
+        "lib": ["ESNext", "DOM", "DOM.Iterable"],
+        "useDefineForClassFields": true,
+        "types": ["vite/client"],
+
         "baseUrl": ".",
         "paths": {
             "#/*": [".vitepress/*"]
         }
-    }
+    },
+    "include": ["**/*.md", "**/*.ts", "**/*.vue", ".vitepress/**/*.ts", ".vitepress/**/*.vue"],
+    "exclude": ["node_modules", "dist", "cache"]
 }

@@ -390,9 +390,6 @@ importers:
 
   .:
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:internal/tsconfig
       '@types/node':
         specifier: 'catalog:'
         version: 24.13.3
@@ -442,9 +439,6 @@ importers:
       '@napi-rs/pinyin':
         specifier: 'catalog:'
         version: 1.7.7(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../../internal/tsconfig
       '@types/markdown-it':
         specifier: 'catalog:'
         version: 14.1.2
@@ -530,9 +524,6 @@ importers:
       '@iconify/vue':
         specifier: 'catalog:'
         version: 5.0.1(vue@3.5.39(typescript@5.9.3))
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../../internal/tsconfig
       '@types/node':
         specifier: 'catalog:'
         version: 24.13.3
@@ -582,9 +573,6 @@ importers:
         specifier: 'catalog:'
         version: 3.5.39(typescript@5.9.3)
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../../internal/tsconfig
       '@types/markdown-it':
         specifier: 'catalog:'
         version: 14.1.2
@@ -691,9 +679,6 @@ importers:
       '@iconify/vue':
         specifier: 'catalog:'
         version: 5.0.1(vue@3.5.39(typescript@5.9.3))
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../../internal/tsconfig
       '@tailwindcss/postcss':
         specifier: 'catalog:'
         version: 4.3.3
@@ -815,9 +800,6 @@ importers:
       '@iconify/vue':
         specifier: 'catalog:'
         version: 5.0.1(vue@3.5.39(typescript@5.9.3))
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../../internal/tsconfig
       '@types/node':
         specifier: 'catalog:'
         version: 24.13.3
@@ -852,30 +834,21 @@ importers:
         specifier: workspace:*
         version: link:../utils
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
       vite:
         specifier: ^8.1.4
         version: 8.1.4(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0)
 
   internal/styles:
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
-
-  internal/tsconfig:
-    dependencies:
+      typescript:
+        specifier: 'catalog:'
+        version: 5.9.3
       vite:
         specifier: ^8.1.4
         version: 8.1.4(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0)
 
   internal/types:
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
       '@types/node':
         specifier: 'catalog:'
         version: 24.13.3
@@ -910,9 +883,6 @@ importers:
       '@iconify/vue':
         specifier: 'catalog:'
         version: 5.0.1(vue@3.5.39(typescript@5.9.3))
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
       unplugin-icons:
         specifier: 'catalog:'
         version: 24.0.0(@vue/compiler-sfc@3.5.39)(rolldown@1.1.5)(vite@8.1.4(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0))
@@ -947,9 +917,6 @@ importers:
         specifier: 'catalog:'
         version: 3.5.39(typescript@5.9.3)
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
       '@types/markdown-it':
         specifier: 'catalog:'
         version: 14.1.2
@@ -972,9 +939,6 @@ importers:
         specifier: 'catalog:'
         version: 8.4.2
     devDependencies:
-      '@navifox/tsconfig':
-        specifier: workspace:*
-        version: link:../../internal/tsconfig
       '@types/markdown-it':
         specifier: 'catalog:'
         version: 14.1.2

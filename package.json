@@ -10,6 +10,8 @@
         "build:hei": "pnpm --filter @navifox/hei run build",
         "build:refs": "pnpm --filter @navifox/refs run build",
         "build:www": "pnpm --filter @navifox/www run build",
+        "check": "pnpm run check:tsconfig && pnpm run lint && pnpm run typecheck && pnpm run fmt:check",
+        "check:tsconfig": "node ./scripts/check-tsconfig.mjs",
         "clean": "node ./scripts/clean.mjs",
         "dev:blog": "pnpm --filter @navifox/blog run dev --host",
         "dev:docs": "pnpm --filter @navifox/docs run dev --host",
@@ -37,7 +39,6 @@
         "upgrade:patch": "pnpm dlx taze patch -w --recursive"
     },
     "devDependencies": {
-        "@navifox/tsconfig": "workspace:*",
         "@types/node": "catalog:",
         "dprint": "catalog:",
         "oxfmt": "catalog:",

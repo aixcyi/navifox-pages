@@ -67,7 +67,6 @@
 | `./apps/www/` | @navifox/www | [路狐领航](https://www.navifox.net)。 |
 | `./internal/constants/` | @navifox/constants | 存放全局常量。 |
 | `./internal/styles/` | @navifox/styles | 存放全局样式及字体。 |
-| `./internal/tsconfig/` | @navifox/tsconfig | 存放共享 `tsconfig` 配置。 |
 | `./internal/types/` | @navifox/types | 存放全局类型定义。 |
 | `./internal/ui/` | @navifox/ui | 存放共享 UI。 |
 | `./internal/utils/` | @navifox/utils | 存放共享工具。 |
@@ -80,6 +79,7 @@
 3. 除了 `./packages/` 之外的所有子项目 `package.json` 的 `private` 字段值固定为 `true`。
 4. 根 `package.json` 包含 `devEngines` 字段，用于约束协作时的 pnpm 版本（`11.11.0`）和 Node.js 版本（`>=22.22.2`）。
 5. 第三方依赖使用 `catalog:` 协议统一在 `pnpm-workspace.yaml` 中管理版本号。
+6. 各包的 `tsconfig.json` 各自维护完整配置，不继承仓库内的共享配置；`pnpm run typecheck` 会先运行 `scripts/check-tsconfig.mjs`，校验严格度选项未被放宽、`types` 引用的依赖已声明。
 
 ## 工作流
 

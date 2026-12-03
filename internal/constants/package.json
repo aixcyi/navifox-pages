@@ -28,7 +28,6 @@
         "@navifox/utils": "workspace:*"
     },
     "devDependencies": {
-        "@navifox/tsconfig": "workspace:*",
         "vite": "catalog:"
     }
 }

@@ -12,8 +12,12 @@
             "default": "./src/fonts.css"
         }
     },
+    "scripts": {
+        "typecheck": "tsc --noEmit"
+    },
     "dependencies": {},
     "devDependencies": {
-        "@navifox/tsconfig": "workspace:*"
+        "typescript": "catalog:",
+        "vite": "catalog:"
     }
 }
