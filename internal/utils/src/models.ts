@@ -51,7 +51,9 @@ export const website = {
      * {@link https://developer.mozilla.org/zh-CN/docs/Web/HTML/Reference/Elements/link `<link />`}
      * 。
      */
-    *links(site: Website) {
+    // 显式标注产出类型是必需的：生成器会把对象字面量里的 `rel` 拓宽成 `string`，
+    // 而 `@unhead/vue` 的 `link.rel` 是字面量联合，拓宽后就无法再传入 `useHead`。
+    *links(site: Website): Generator<{ rel: 'icon'; href: string; type?: string }> {
         if (site.icon && site.mime) yield { rel: 'icon', href: site.icon, type: site.mime };
         else if (site.icon) yield { rel: 'icon', href: site.icon };
     },

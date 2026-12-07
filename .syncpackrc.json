@@ -22,7 +22,7 @@
         },
         {
             "label": "`catalog:` packages",
-            "pinVersion": "catalog:",
+            "policy": "catalog",
             "dependencies": [
                 "@iconify/vue",
                 "@tailwindcss/vite",

@@ -19,13 +19,8 @@
         "vue": "catalog:"
     },
     "devDependencies": {
-        "@types/markdown-it": "catalog:",
         "@types/node": "catalog:",
         "bestzip": "catalog:",
-        "glob": "catalog:",
-        "gray-matter": "catalog:",
-        "markdown-it": "catalog:",
-        "path-to-regexp": "catalog:",
         "vite": "catalog:",
         "vitepress": "catalog:",
         "vue-tsc": "catalog:"

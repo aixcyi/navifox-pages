@@ -14,59 +14,59 @@ catalog:
   '@iconify-json/bi': ^1.2.7
   '@iconify-json/bx': ^1.2.3
   '@iconify-json/bytesize': ^1.2.2
-  '@iconify-json/carbon': ^1.2.27
+  '@iconify-json/carbon': ^1.2.30
   '@iconify-json/catppuccin': ^1.2.17
-  '@iconify-json/codicon': ^1.2.73
-  '@iconify-json/devicon': ^1.2.67
-  '@iconify-json/devicon-plain': ^1.2.61
+  '@iconify-json/codicon': ^1.2.79
+  '@iconify-json/devicon': ^1.2.88
+  '@iconify-json/devicon-plain': ^1.2.79
   '@iconify-json/fa6-brands': ^1.2.6
   '@iconify-json/icons8': ^1.2.1
   '@iconify-json/lineicons': ^1.2.6
-  '@iconify-json/logos': ^1.2.14
-  '@iconify-json/material-symbols': ^1.2.93
+  '@iconify-json/logos': ^1.2.21
+  '@iconify-json/material-symbols': ^1.2.102
   '@iconify-json/mdi': ^1.2.3
-  '@iconify-json/mingcute': ^1.2.8
-  '@iconify-json/simple-icons': ^1.2.97
+  '@iconify-json/mingcute': ^1.2.10
+  '@iconify-json/simple-icons': ^1.2.105
   '@iconify-json/skill-icons': ^1.2.4
   '@iconify-json/svg-spinners': ^1.2.4
-  '@iconify-json/tabler': ^1.2.39
+  '@iconify-json/tabler': ^1.2.49
   '@iconify-json/uis': ^1.2.3
-  '@iconify-json/vscode-icons': ^1.2.77
+  '@iconify-json/vscode-icons': ^1.2.104
   '@iconify-json/zondicons': ^1.2.2
-  '@iconify/vue': ^5.0.1
-  '@napi-rs/pinyin': ^1.7.7
-  '@tailwindcss/postcss': ^4.3.3
-  '@tailwindcss/vite': ^4.3.3
-  '@types/markdown-it': ^14.1.2
-  '@types/node': ^24.13.3
-  '@unhead/vue': 3.0.0-beta.6
-  '@vitejs/plugin-vue': ^6.0.7
-  '@vue/tsconfig': ^0.8.1
-  '@vueuse/core': ^14.3.0
-  '@vueuse/integrations': ^14.3.0
-  bestzip: ^3.0.1
+  '@iconify/vue': ^5.0.6
+  '@napi-rs/pinyin': ^1.8.0
+  '@tailwindcss/postcss': ^4.3.5
+  '@tailwindcss/vite': ^4.3.5
+  '@types/markdown-it': ^14.2.0
+  '@types/node': ^22.20.7
+  '@unhead/vue': 3.5.5
+  '@vitejs/plugin-vue': ^6.1.1
+  '@vue/tsconfig': ^0.9.1
+  '@vueuse/core': ^14.4.0
+  '@vueuse/integrations': ^14.4.0
+  bestzip: ^4.0.5
   date-fns: ^4.4.0
-  dprint: ^0.64.0
-  es-toolkit: ^1.49.0
-  genshin-db: ^5.2.14
-  glob: ^13.0.6
+  dprint: ^0.66.2
+  es-toolkit: ^1.53.2
+  genshin-db: ^5.2.15
+  glob: ^15.0.2
   gray-matter: ^4.0.3
-  gsap: ^3.15.0
-  markdown-it: ^14.3.0
+  gsap: ^3.15.1
+  markdown-it: ^14.3.3
   markdown-it-mathjax3: ^4.3.2
-  oxfmt: ^0.45.0
-  oxlint: ^1.73.0
-  path-to-regexp: ^8.4.2
+  oxfmt: ^0.81.0
+  oxlint: ^1.96.0
+  path-to-regexp: ^9.0.1
   qrcode: ^1.5.4
-  reka-ui: ^2.10.1
-  syncpack: ^14.3.1
-  tailwindcss: ^4.3.3
+  reka-ui: ^2.12.0
+  syncpack: ^15.3.5
+  tailwindcss: ^4.3.5
   typescript: ~5.9.3
   unplugin-icons: ^24.0.0
-  uuid: ^13.0.2
-  vite: ^8.1.4
-  vitepress: 2.0.0-alpha.18
-  vitepress-plugin-group-icons: ^1.7.6
-  vue: ^3.5.39
-  vue-router: ^4.6.4
-  vue-tsc: ^3.3.7
+  uuid: ^14.0.3
+  vite: ^8.4.1
+  vitepress: 2.0.0-alpha.21
+  vitepress-plugin-group-icons: ^1.8.2
+  vue: ^3.5.47
+  vue-router: ^5.6.1
+  vue-tsc: ^3.4.0
