@@ -5,7 +5,7 @@ import MarkdownIt from 'markdown-it';
 import Icons from 'unplugin-icons/vite';
 import { groupIconMdPlugin, groupIconVitePlugin } from 'vitepress-plugin-group-icons';
 
-import { markdownContainers } from './markdown-containers';
+import { markdownContainers } from './markdown-containers.ts';
 
 const mdit = MarkdownIt();
 
@@ -92,7 +92,7 @@ const configurator = new VitePressConfigurator({
         ],
         resolve: {
             alias: {
-                '#': __dirname,
+                '#': import.meta.dirname,
             },
         },
         server: {

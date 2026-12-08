@@ -16,6 +16,7 @@
 
         "isolatedModules": true,
         "verbatimModuleSyntax": true,
+        "allowImportingTsExtensions": true,
         "esModuleInterop": true,
         "forceConsistentCasingInFileNames": true,
         "skipLibCheck": true,

@@ -66,7 +66,7 @@ const configurator = new VitePressConfigurator({
     vite: {
         resolve: {
             alias: {
-                '#': __dirname,
+                '#': import.meta.dirname,
             },
         },
         server: {
