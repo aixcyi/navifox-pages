@@ -84,8 +84,8 @@ function embedSrc(src: string): string {
                 <pre
                     v-if="image.text"
                     class="absolute right-4 bottom-3 z-1 text-nowrap text-neutral-200 [text-shadow:0_1px_3px_rgb(0_0_0/0.55)]"
-                    >{{ image.text }}</pre
-                >
+                    v-html="image.text"
+                />
                 <!-- 浅色模式保持原样，深色模式默认压暗、悬停恢复全亮。
                      用的是卡片（`article` 上的 `group`）而非图片自身的 hover：
                      指针落在卡片任意位置都算「选中了这条动态」，整卡的配图一起亮起来；

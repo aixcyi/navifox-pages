@@ -13,7 +13,7 @@ const colors = [
     'sky', 'slate', 'stone', 'taupe', 'teal', 'violet', 'yellow', 'zinc',
 ].sort(
     (a, b) => a.length - b.length
-)
+);
 const namespace = ref(head(namespaces));
 const styleCardOver = ref('p-4 rounded-lg bg-slate-100');
 const styleCardInner = ref('p-4 rounded-lg bg-slate-200 text-black');

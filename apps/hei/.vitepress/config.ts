@@ -39,13 +39,13 @@ const configurator = new VitePressConfigurator({
                     linkText: '回到梦开始的地方',
                 },
                 nav: [
-                    /* 在下方以代码形式定义导航栏 */
+                    // 在下方以代码形式定义导航栏
                 ],
                 sidebar: {
-                    /* 在下方以代码形式定义侧边栏 */
+                    // 在下方以代码形式定义侧边栏
                 },
                 socialLinks: [
-                    /* 在下方以代码形式定义社交链接 */
+                    // 在下方以代码形式定义社交链接
                 ],
             },
         },

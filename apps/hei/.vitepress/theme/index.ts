@@ -2,6 +2,7 @@ import type { Theme } from 'vitepress';
 import DefaultTheme from 'vitepress/theme';
 import { h } from 'vue';
 import '@navifox/styles/fonts';
+
 import '@catppuccin/vitepress/theme/macchiato/peach.css';
 import '#/theme/style.css';
 import SpiritBanner from '#/theme/components/SpiritBanner.vue';
