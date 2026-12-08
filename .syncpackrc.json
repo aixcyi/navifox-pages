@@ -18,7 +18,8 @@
         {
             "label": "`workspace:*` packages",
             "pinVersion": "workspace:*",
-            "dependencies": ["@navifox/*"]
+            "dependencies": ["@navifox/*"],
+            "dependencyTypes": ["dev", "prod", "peer"]
         },
         {
             "label": "`catalog:` packages",
