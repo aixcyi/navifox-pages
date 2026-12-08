@@ -42,8 +42,8 @@ catalog:
   '@unhead/vue': 3.5.5
   '@vitejs/plugin-vue': ^6.1.1
   '@vue/tsconfig': ^0.9.1
-  '@vueuse/core': ^14.4.0
-  '@vueuse/integrations': ^14.4.0
+  '@vueuse/core': ^15.1.0
+  '@vueuse/integrations': ^15.1.0
   bestzip: ^4.0.5
   date-fns: ^4.4.0
   dprint: ^0.66.2

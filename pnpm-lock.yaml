@@ -302,11 +302,11 @@ catalogs:
       specifier: ^0.9.1
       version: 0.9.1
     '@vueuse/core':
-      specifier: ^14.4.0
-      version: 14.4.0
+      specifier: ^15.1.0
+      version: 15.1.0
     '@vueuse/integrations':
-      specifier: ^14.4.0
-      version: 14.4.0
+      specifier: ^15.1.0
+      version: 15.1.0
     bestzip:
       specifier: ^4.0.5
       version: 4.0.5
@@ -428,7 +428,7 @@ importers:
         version: link:../../packages/vitepress
       '@vueuse/core':
         specifier: 'catalog:'
-        version: 14.4.0(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(vue@3.5.47(typescript@5.9.3))
       vue:
         specifier: 'catalog:'
         version: 3.5.47(typescript@5.9.3)
@@ -495,7 +495,7 @@ importers:
         version: 3.5.5(@oxc-project/types@0.160.0)(lightningcss@1.33.0)(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0))(vue@3.5.47(typescript@5.9.3))
       '@vueuse/core':
         specifier: 'catalog:'
-        version: 14.4.0(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(vue@3.5.47(typescript@5.9.3))
       gsap:
         specifier: 'catalog:'
         version: 3.15.1
@@ -568,7 +568,7 @@ importers:
         version: link:../../packages/vitepress
       '@vueuse/core':
         specifier: 'catalog:'
-        version: 14.4.0(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(vue@3.5.47(typescript@5.9.3))
       vue:
         specifier: 'catalog:'
         version: 3.5.47(typescript@5.9.3)
@@ -611,7 +611,7 @@ importers:
         version: 3.5.5(@oxc-project/types@0.160.0)(lightningcss@1.33.0)(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0))(vue@3.5.47(typescript@5.9.3))
       '@vueuse/core':
         specifier: 'catalog:'
-        version: 14.4.0(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(vue@3.5.47(typescript@5.9.3))
       es-toolkit:
         specifier: 'catalog:'
         version: 1.53.2
@@ -720,10 +720,10 @@ importers:
         version: 3.5.5(@oxc-project/types@0.160.0)(lightningcss@1.33.0)(rolldown@1.3.4)(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0))(vue@3.5.47(typescript@5.9.3))
       '@vueuse/core':
         specifier: 'catalog:'
-        version: 14.4.0(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(vue@3.5.47(typescript@5.9.3))
       '@vueuse/integrations':
         specifier: 'catalog:'
-        version: 14.4.0(focus-trap@8.2.6)(qrcode@1.5.4)(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(focus-trap@8.2.6)(qrcode@1.5.4)(vue@3.5.47(typescript@5.9.3))
       gsap:
         specifier: 'catalog:'
         version: 3.15.1
@@ -857,7 +857,7 @@ importers:
         version: link:../utils
       '@vueuse/core':
         specifier: 'catalog:'
-        version: 14.4.0(vue@3.5.47(typescript@5.9.3))
+        version: 15.1.0(vue@3.5.47(typescript@5.9.3))
       reka-ui:
         specifier: 'catalog:'
         version: 2.12.0(vue@3.5.47(typescript@5.9.3))
@@ -1997,48 +1997,6 @@ packages:
     engines: {node: '>=22'}
     peerDependencies:
       vue: ^3.5.0
-
-  '@vueuse/integrations@14.4.0':
-    resolution: {integrity: sha512-oJz9qTgczvA7L1nXQFRU7h8tQbOCoiceqvMMhT9XYMyOGTqLJ2rEa09PON+nD2t48sZUfeOmg4eaWJXV4sZb/w==}
-    peerDependencies:
-      async-validator: ^4
-      axios: ^1
-      change-case: ^5
-      drauu: ^0.4
-      focus-trap: ^7 || ^8
-      fuse.js: ^7
-      idb-keyval: ^6
-      jwt-decode: ^4
-      nprogress: ^0.2
-      qrcode: ^1.5
-      sortablejs: ^1
-      universal-cookie: ^7 || ^8
-      vue: ^3.5.0
-    peerDependenciesMeta:
-      async-validator:
-        optional: true
-      axios:
-        optional: true
-      change-case:
-        optional: true
-      drauu:
-        optional: true
-      focus-trap:
-        optional: true
-      fuse.js:
-        optional: true
-      idb-keyval:
-        optional: true
-      jwt-decode:
-        optional: true
-      nprogress:
-        optional: true
-      qrcode:
-        optional: true
-      sortablejs:
-        optional: true
-      universal-cookie:
-        optional: true
 
   '@vueuse/integrations@15.1.0':
     resolution: {integrity: sha512-wkWMVNeK8kpLzX1piF5Oo5RUEiCsPj6eAQINrlP0OUp1vWF1mFsaTKH9qK7/qiWZDfkZfkLREDeTVutcJsR2aQ==}
@@ -4196,15 +4154,6 @@ snapshots:
       '@vueuse/metadata': 15.1.0
       '@vueuse/shared': 15.1.0(vue@3.5.47(typescript@5.9.3))
       vue: 3.5.47(typescript@5.9.3)
-
-  '@vueuse/integrations@14.4.0(focus-trap@8.2.6)(qrcode@1.5.4)(vue@3.5.47(typescript@5.9.3))':
-    dependencies:
-      '@vueuse/core': 14.4.0(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/shared': 14.4.0(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
-    optionalDependencies:
-      focus-trap: 8.2.6
-      qrcode: 1.5.4
 
   '@vueuse/integrations@15.1.0(focus-trap@8.2.6)(qrcode@1.5.4)(vue@3.5.47(typescript@5.9.3))':
     dependencies:
